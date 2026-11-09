@@ -1,118 +1,93 @@
 import marimo
 
 __generated_with = "0.25.0"
-app = marimo.App()
+app = marimo.App(width="medium")
 
 
 @app.cell
-def _():
+def imports():
     import marimo as mo
     import numpy as np
+    from sklearn.metrics import ConfusionMatrixDisplay
+    import matplotlib.pyplot as plt
+
+    import regex
     import os
+    import json
+    import random
     os.environ["KERAS_BACKEND"] = "torch"
     import keras
     from sklearn.model_selection import train_test_split
     import utils_tp3 as u
-    from matplotlib import pyplot as plt
 
-    return keras, np, plt, train_test_split, u
-
-
-@app.cell
-def _(u):
-    import importlib
-    importlib.reload(u)
-    return
+    return keras, mo, plt, u
 
 
 @app.cell
 def _(u):
-    corpus = u.load_text("./corpus-classif.json", limit=500)
-    categories = list(sorted({ d['label'] for d in corpus }))
-    code_categories = {c:i for i, c in enumerate(categories)}
-    return categories, code_categories, corpus
+    corpus, labels, encodeur = u.load_data()
+    tv = u.create_textvectorizer(corpus, 5000)
+    train, dev, test = u.stratified_split(corpus)
+    return dev, encodeur, labels, test, train, tv
 
 
 @app.cell
-def _():
-    max_tokens = 1000
-    split = "whitespace"
-    ngrams = None
-    output_mode = "int"
-    sequence_length = 1000
-    return max_tokens, ngrams, output_mode, sequence_length, split
+def _(dev, encodeur, test, train, tv, u):
+    X_train, Y_train = u.encode(train, tv, encodeur)
+    X_valid, Y_valid = u.encode(dev, tv, encodeur)
+    X_test, Y_test = u.encode(test, tv, encodeur)
+    return X_test, X_train, X_valid, Y_test, Y_train, Y_valid
 
 
 @app.cell
-def _(
-    corpus,
-    keras,
-    max_tokens,
-    ngrams,
-    output_mode,
-    sequence_length,
-    split,
-    train_test_split,
-):
-    train, test = train_test_split(corpus, train_size=0.8, random_state=42)
-    tv = keras.layers.TextVectorization(
-            max_tokens=max_tokens,
-            standardize=None,
-            split=split,
-            ngrams=ngrams,
-            output_mode=output_mode,
-            output_sequence_length=sequence_length,
-        )
-    tv.adapt([line['text'] for line in train])
-    return test, train, tv
-
-
-@app.cell
-def _(code_categories, np, test, train, tv):
-
-    X_train = tv([line['text'] for line in train])
-    Y_train = np.array([code_categories[line['label']] for line in train])
-
-    X_test = tv([line['text'] for line in test])
-    Y_test = np.array([code_categories[line['label']] for line in test])
-    return X_test, X_train, Y_test, Y_train
-
-
-@app.cell
-def _(X_train, Y_train, categories, sequence_length, tv, u):
-    model = u.model_embedding(
-        nb_input=sequence_length,
-        nb_classes=len(categories),
-        vocab_size=tv.vocabulary_size()
-    )
-    #model.layers[0].adapt(X_train)
-    history = model.fit(
-        X_train,
-        Y_train,
-        epochs=100,
-        batch_size=32,
-        validation_split=0.2
-    )
+def _(X_train, X_valid, Y_train, Y_valid, keras, labels, tv, u):
+    model = u.create_model_func(30, tv.get_vocabulary(), nb_classes=len(labels), optim='adam')
+    history = model.fit(X_train, Y_train,
+                        epochs = 400,
+                        validation_data=(X_valid, Y_valid),
+                        callbacks=[keras.callbacks.EarlyStopping("val_accuracy", start_from_epoch=50, patience=30)]
+                       )
     return history, model
 
 
 @app.cell
-def _(X_test, Y_test, model):
-    model.evaluate(X_test, Y_test)
+def _(history, plt, u):
+    u.plot_history(history)
+    plt.show()
     return
 
 
 @app.cell
-def _(history, plt):
-    plt.figure(figsize=(10,6))
-    plt.plot(history.history["accuracy"], label="Training Accuracy")
-    plt.plot(history.history["val_accuracy"], label="Validation Accuracy")
-    plt.title("Training and Validation Accuracy Over Epochs")
-    plt.xlabel("Epoch")
-    plt.ylabel("Accuracy")
-    plt.legend()
-    plt.grid(True)
-    plt.gca()
+def _(X_test, Y_test, model):
+    model.evaluate(X_test, Y_test, batch_size=1)
+    return
+
+
+@app.cell
+def matrice_de_confusion(X_test, Y_test, labels, model, u):
+    u.plot_confusion(model, X_test, Y_test, labels)
+    return
+
+
+@app.cell
+def _(model):
+    model.summary()
+    return
+
+
+@app.cell
+def _(model, tv, u):
+    import plotly.express as px
+    from umap import UMAP
+
+    u.plot_embeddings(model, tv, 0)
+    return
+
+
+@app.cell
+def _(keras, mo, model):
+    keras.utils.plot_model(model, show_dtype=True, show_shapes=True, show_layer_names=True, show_layer_activations=True)
+    mo.image("./model.png")
     return
 
 
