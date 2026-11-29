@@ -74,7 +74,7 @@ def encode(subcorpus, tv, encodeur):
     return tv(subcorpus[0]), np.array([encodeur[y] for y in subcorpus[1]])
 
 
-def create_model_seq(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dropout=0.5, optim="sgd"):
+def create_model_seq(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dropout=0.5, optim="sgd", units=64):
     """
         Modèle simple, "séquentiel"
     """
@@ -82,7 +82,7 @@ def create_model_seq(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dro
     model = keras.Sequential([
         keras.layers.Input(shape=(nb_input,)),
         keras.layers.Embedding(voc_size, emb_size),
-        keras.layers.GlobalMaxPooling1D(),
+        keras.layers.LSTM(units)(input),
         keras.layers.Dropout(dropout),
         keras.layers.Dense(nb_classes, use_bias=False, activation='softmax')
     ])
@@ -95,7 +95,7 @@ def create_model_seq(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dro
     return model
 
 
-def create_model_func(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dropout=0.5, optim="sgd"):
+def create_model_func(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dropout=0.5, optim="sgd", units=64):
     """
         Example de modèle plus profond avec connexions résiduelles
         (à visualiser avec keras.utils.plot_model)
@@ -106,7 +106,8 @@ def create_model_func(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dr
     emb = keras.layers.Embedding(voc_size, 
                                emb_size,
                               )(inputs)
-    pool = keras.layers.GlobalAveragePooling1D()(emb)
+    # pool = keras.layers.GlobalAveragePooling1D()(emb)
+    pool = keras.layers.LSTM(units)(emb)
     pool = keras.layers.Normalization()(pool)
     hidden = keras.layers.Dense(emb_size, 
                                 use_bias=False, activation="relu")(pool)

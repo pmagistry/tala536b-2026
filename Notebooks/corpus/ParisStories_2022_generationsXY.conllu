@@ -1,0 +1,1101 @@
+# sent_id = ParisStories_2022_2_générationsXY__1
+# speaker = L1
+# text = Nicolas peut-être qui regardait.
+1	Nicolas	Nicolas	PROPN	_	_	0	root	_	WordAlignmentBegin=32|WordAlignmentEnd=306
+2	peut-être	peut-être	ADV	_	_	1	advmod	_	WordAlignmentBegin=306|WordAlignmentEnd=580
+3	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	WordAlignmentBegin=580|WordAlignmentEnd=853
+4	regardait	regarder	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	acl:relcl	_	Exponence[Number]=Absent|Exponence[Person]=Absent|SpaceAfter=No|WordAlignmentBegin=853|WordAlignmentEnd=1127
+5	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=1127|WordAlignmentEnd=1127
+
+# sent_id = ParisStories_2022_2_générationsXY__2
+# speaker = L1
+# text = et, euh, du coup, moi, j'étais là.
+1	et	et	CCONJ	_	_	13	cc	_	SpaceAfter=No|WordAlignmentBegin=2050|WordAlignmentEnd=2226
+2	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=2226|WordAlignmentEnd=2226
+3	euh	euh	INTJ	_	_	13	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=2226|WordAlignmentEnd=2403
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=2403|WordAlignmentEnd=2403
+5-6	du	_	_	_	_	_	_	_	_
+5	de	de	ADP	_	_	7	case	_	WordAlignmentBegin=2403|WordAlignmentEnd=2579
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	coup	coup	NOUN	_	Gender=Masc|Number=Sing	13	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=2579|WordAlignmentEnd=2755
+8	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=2755|WordAlignmentEnd=2755
+9	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	13	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=2758|WordAlignmentEnd=2912
+10	,	,	PUNCT	_	_	9	punct	_	WordAlignmentBegin=2912|WordAlignmentEnd=2912
+11	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=2912|WordAlignmentEnd=3067
+12	étais	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	13	cop	_	WordAlignmentBegin=3067|WordAlignmentEnd=3221
+13	là	là	ADV	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=3221|WordAlignmentEnd=3376
+14	.	.	PUNCT	_	_	13	punct	_	WordAlignmentBegin=3376|WordAlignmentEnd=3376
+
+# sent_id = ParisStories_2022_2_générationsXY__3
+# speaker = L1
+# text = et puis, je voulais jouer, faire un truc.
+1	et	et	CCONJ	_	ExtPos=CCONJ	5	cc	_	Idiom=Yes|WordAlignmentBegin=3376|WordAlignmentEnd=3530
+2	puis	puis	CCONJ	_	_	1	fixed	_	InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=3530|WordAlignmentEnd=3724
+3	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=3724|WordAlignmentEnd=3724
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=3724|WordAlignmentEnd=3918
+5	voulais	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=3918|WordAlignmentEnd=4112
+6	jouer	jouer	VERB	_	VerbForm=Inf	5	xcomp	_	SpaceAfter=No|Subject=SubjRaising|WordAlignmentBegin=4112|WordAlignmentEnd=4306
+7	,	,	PUNCT	_	_	8	punct	_	WordAlignmentBegin=4306|WordAlignmentEnd=4306
+8	faire	faire	VERB	_	VerbForm=Inf	6	appos	_	Subject=SubjRaising|WordAlignmentBegin=4306|WordAlignmentEnd=4498
+9	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	WordAlignmentBegin=4498|WordAlignmentEnd=4689
+10	truc	truc	NOUN	_	Gender=Masc|Number=Sing	8	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=4689|WordAlignmentEnd=4881
+11	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=4881|WordAlignmentEnd=4881
+
+# sent_id = ParisStories_2022_2_générationsXY__4
+# speaker = L1
+# text = et, euh, il y avait ça à la télé.
+1	et	et	CCONJ	_	_	7	cc	_	SpaceAfter=No|WordAlignmentBegin=4881|WordAlignmentEnd=5087
+2	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=5087|WordAlignmentEnd=5087
+3	euh	euh	INTJ	_	_	7	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=5087|WordAlignmentEnd=5293
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=5293|WordAlignmentEnd=5293
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=5293|WordAlignmentEnd=5499
+6	y	y	PRON	_	Person=3|PronType=Prs	7	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=5499|WordAlignmentEnd=5706
+7	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=5706|WordAlignmentEnd=5912
+8	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=5912|WordAlignmentEnd=6118
+9	à	à	ADP	_	_	11	case	_	WordAlignmentBegin=6118|WordAlignmentEnd=6118
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=6118|WordAlignmentEnd=6324
+11	télé	télé	NOUN	_	Gender=Fem|Number=Sing	7	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=6324|WordAlignmentEnd=6530
+12	.	.	PUNCT	_	_	7	punct	_	WordAlignmentBegin=6530|WordAlignmentEnd=6530
+
+# sent_id = ParisStories_2022_2_générationsXY__5
+# speaker = L1
+# text = et vous étiez là avec Flora en train de rire.
+1	et	et	CCONJ	_	_	4	cc	_	WordAlignmentBegin=6530|WordAlignmentEnd=6686
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Polite=Unknown|WordAlignmentBegin=6686|WordAlignmentEnd=6842
+3	étiez	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	4	cop	_	WordAlignmentBegin=6842|WordAlignmentEnd=6998
+4	là	là	ADV	_	_	0	root	_	WordAlignmentBegin=6998|WordAlignmentEnd=7154
+5	avec	avec	ADP	_	_	6	case	_	WordAlignmentBegin=7154|WordAlignmentEnd=7310
+6	Flora	Flora	PROPN	_	Gender=Fem|Number=Sing	4	obl:mod	_	Exponence[Gender]=Inherent|WordAlignmentBegin=7310|WordAlignmentEnd=7466
+7	en	en	ADP	_	_	8	case	_	WordAlignmentBegin=7466|WordAlignmentEnd=7622
+8	train	train	NOUN	_	Gender=Masc|Number=Sing	4	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=7622|WordAlignmentEnd=7778
+9	de	de	ADP	_	_	10	mark	_	WordAlignmentBegin=7778|WordAlignmentEnd=7934
+10	rire	rire	VERB	_	VerbForm=Inf	8	xcomp	_	SpaceAfter=No|Subject=SubjRaising|WordAlignmentBegin=7934|WordAlignmentEnd=8090
+11	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=8090|WordAlignmentEnd=8090
+
+# sent_id = ParisStories_2022_2_générationsXY__6
+# speaker = L1
+# text = vous ricaniez.
+1	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Polite=Unknown|WordAlignmentBegin=8090|WordAlignmentEnd=8314
+2	ricaniez	ricaner	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No|WordAlignmentBegin=8314|WordAlignmentEnd=8539
+3	.	.	PUNCT	_	_	2	punct	_	WordAlignmentBegin=8539|WordAlignmentEnd=8539
+
+# sent_id = ParisStories_2022_2_générationsXY__7
+# speaker = L1
+# text = vous étiez là ha ha ha, oh la la !
+1	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Polite=Unknown|WordAlignmentBegin=8539|WordAlignmentEnd=8763
+2	étiez	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Imp|VerbForm=Fin	3	cop	_	WordAlignmentBegin=8763|WordAlignmentEnd=8988
+3	là	là	ADV	_	_	0	root	_	WordAlignmentBegin=8988|WordAlignmentEnd=9212
+4	ha	ha	INTJ	_	_	3	obj	_	Reported=Yes|WordAlignmentBegin=9212|WordAlignmentEnd=9436
+5	ha	ha	INTJ	_	_	4	dep	_	WordAlignmentBegin=9436|WordAlignmentEnd=9661
+6	ha	ha	INTJ	_	_	5	dep	_	SpaceAfter=No|WordAlignmentBegin=9661|WordAlignmentEnd=9885
+7	,	,	PUNCT	_	_	5	punct	_	_
+8	oh	oh	INTJ	_	_	4	conj	_	WordAlignmentBegin=9885|WordAlignmentEnd=10078
+9	la	la	INTJ	_	_	8	dep	_	WordAlignmentBegin=10078|WordAlignmentEnd=10271
+10	la	la	INTJ	_	_	9	dep	_	WordAlignmentBegin=10271|WordAlignmentEnd=10464
+11	!	!	PUNCT	_	_	4	punct	_	WordAlignmentBegin=9885|WordAlignmentEnd=9885
+
+# sent_id = ParisStories_2022_2_générationsXY__8
+# speaker = L1
+# text = parce qu'il se passait des trucs bizarres.
+1	parce	parce	ADV	_	ExtPos=SCONJ	5	mark	_	Automated=Yes|Idiom=Yes|SingleSpeaker=Yes|WordAlignmentBegin=10464|WordAlignmentEnd=10598
+2	qu'	que	SCONJ	_	_	1	fixed	_	InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=10598|WordAlignmentEnd=10731
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=10731|WordAlignmentEnd=10865
+4	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pv	_	Exponence[Person]=Inherent|WordAlignmentBegin=10865|WordAlignmentEnd=10999
+5	passait	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__7::2|Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=10999|WordAlignmentEnd=11132
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	WordAlignmentBegin=11132|WordAlignmentEnd=11266
+7	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=11266|WordAlignmentEnd=11399
+8	bizarres	bizarre	ADJ	_	Gender=Masc|Number=Plur	7	amod	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=11399|WordAlignmentEnd=11533
+9	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=11533|WordAlignmentEnd=11533
+
+# sent_id = ParisStories_2022_2_générationsXY__9
+# speaker = L1
+# text = et c'était un peu gore.
+1	et	et	CCONJ	_	_	6	cc	_	WordAlignmentBegin=11533|WordAlignmentEnd=11662
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=11662|WordAlignmentEnd=11792
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	_	WordAlignmentBegin=11792|WordAlignmentEnd=11921
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	WordAlignmentBegin=11921|WordAlignmentEnd=12050
+5	peu	peu	NOUN	_	Gender=Masc|Number=Sing	6	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=12050|WordAlignmentEnd=12179
+6	gore	gore	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=12179|WordAlignmentEnd=12309
+7	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=12309|WordAlignmentEnd=12309
+
+# sent_id = ParisStories_2022_2_générationsXY__10
+# speaker = L1
+# text = genre, il y avait, on, on l'opérait du cerveau.
+1	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	5	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=12309|WordAlignmentEnd=12438
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=12438|WordAlignmentEnd=12438
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=12438|WordAlignmentEnd=12567
+4	y	y	PRON	_	Person=3|PronType=Prs	5	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=12567|WordAlignmentEnd=12696
+5	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	reparandum	_	Exponence[Number]=Absent|Exponence[Person]=Absent|SpaceAfter=No|WordAlignmentBegin=12696|WordAlignmentEnd=12826
+6	,	,	PUNCT	_	_	5	punct	_	WordAlignmentBegin=12826|WordAlignmentEnd=12826
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	reparandum	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=12826|WordAlignmentEnd=12955
+8	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=12955|WordAlignmentEnd=12955
+9	on	on	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=12955|WordAlignmentEnd=13198
+10	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	11	obj	_	Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=13198|WordAlignmentEnd=13441
+11	opérait	opérer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=13441|WordAlignmentEnd=13683
+12-13	du	_	_	_	_	_	_	_	_
+12	de	de	ADP	_	_	14	case	_	WordAlignmentBegin=13683|WordAlignmentEnd=13926
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	cerveau	cerveau	NOUN	_	Gender=Masc|Number=Sing	11	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=13926|WordAlignmentEnd=14169
+15	.	.	PUNCT	_	_	11	punct	_	WordAlignmentBegin=14169|WordAlignmentEnd=14169
+
+# sent_id = ParisStories_2022_2_générationsXY__11
+# speaker = L1
+# text = et ils montraient l'opération.
+1	et	et	CCONJ	_	_	3	cc	_	WordAlignmentBegin=14169|WordAlignmentEnd=14384
+2	ils	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=14384|WordAlignmentEnd=14598
+3	montraient	montrer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|WordAlignmentBegin=14598|WordAlignmentEnd=14813
+4	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=14813|WordAlignmentEnd=15027
+5	opération	opération	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=15027|WordAlignmentEnd=15242
+6	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=15242|WordAlignmentEnd=15242
+
+# sent_id = ParisStories_2022_2_générationsXY__12
+# speaker = L1
+# text = et moi, je comprenais pas.
+1	et	et	CCONJ	_	_	5	cc	_	WordAlignmentBegin=15242|WordAlignmentEnd=15424
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	5	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=15424|WordAlignmentEnd=15605
+3	,	,	PUNCT	_	_	2	punct	_	WordAlignmentBegin=15605|WordAlignmentEnd=15605
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=15605|WordAlignmentEnd=15787
+5	comprenais	comprendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=15787|WordAlignmentEnd=15968
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	SpaceAfter=No|WordAlignmentBegin=15968|WordAlignmentEnd=16150
+7	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=16150|WordAlignmentEnd=16150
+
+# sent_id = ParisStories_2022_2_générationsXY__13
+# speaker = L1
+# text = je suis là mais en vrai, ça fait pas peur.
+1	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=16150|WordAlignmentEnd=16271
+2	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	WordAlignmentBegin=16271|WordAlignmentEnd=16391
+3	là	là	ADV	_	_	0	root	_	WordAlignmentBegin=16391|WordAlignmentEnd=16512
+4	mais	mais	CCONJ	_	_	9	cc	_	WordAlignmentBegin=16512|WordAlignmentEnd=16632
+5	en	en	ADP	_	_	6	case	_	WordAlignmentBegin=16632|WordAlignmentEnd=16753
+6	vrai	vrai	NOUN	_	Gender=Masc|Number=Sing	9	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=16753|WordAlignmentEnd=16873
+7	,	,	PUNCT	_	_	6	punct	_	WordAlignmentBegin=16873|WordAlignmentEnd=16873
+8	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=16873|WordAlignmentEnd=16994
+9	fait	faire	VERB	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	Exponence[Person]=Absent|Reported=Yes|WordAlignmentBegin=16994|WordAlignmentEnd=17114
+10	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	WordAlignmentBegin=17114|WordAlignmentEnd=17235
+11	peur	peur	NOUN	_	Gender=Fem|Number=Sing	9	obj:lvc	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=17235|WordAlignmentEnd=17355
+12	.	.	PUNCT	_	_	9	punct	_	WordAlignmentBegin=17355|WordAlignmentEnd=17355
+
+# sent_id = ParisStories_2022_2_générationsXY__14
+# speaker = L1
+# text = c'est juste dégueu.
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=17355|WordAlignmentEnd=17572
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	WordAlignmentBegin=17572|WordAlignmentEnd=17790
+3	juste	juste	ADV	_	_	4	advmod	_	WordAlignmentBegin=17790|WordAlignmentEnd=18007
+4	dégueu	dégueu	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=NotInThisDialect|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=18007|WordAlignmentEnd=18224
+5	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=18224|WordAlignmentEnd=18224
+
+# sent_id = ParisStories_2022_2_générationsXY__15
+# speaker = L1
+# text = et voilà.
+1	et	et	CCONJ	_	_	2	cc	_	WordAlignmentBegin=19128|WordAlignmentEnd=19280
+2	voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=19280|WordAlignmentEnd=19431
+3	.	.	PUNCT	_	_	2	punct	_	WordAlignmentBegin=19431|WordAlignmentEnd=19431
+
+# sent_id = ParisStories_2022_2_générationsXY__16
+# speaker = L2
+# text = hm, je me souviens pas du tout.
+1	hm	hm	INTJ	_	_	5	discourse	_	SpaceAfter=No|WordAlignmentBegin=19380|WordAlignmentEnd=19534
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=19534|WordAlignmentEnd=19534
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=19534|WordAlignmentEnd=19689
+4	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	5	expl:pv	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=19689|WordAlignmentEnd=19843
+5	souviens	souvenir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=19843|WordAlignmentEnd=19997
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	WordAlignmentBegin=19997|WordAlignmentEnd=20151
+7-8	du	_	_	_	_	_	_	_	_
+7	de	de	ADP	_	_	9	case	_	WordAlignmentBegin=20151|WordAlignmentEnd=20306
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	tout	tout	NOUN	_	Gender=Masc|Number=Sing	6	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=20306|WordAlignmentEnd=20460
+10	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=20460|WordAlignmentEnd=20460
+
+# sent_id = ParisStories_2022_2_générationsXY__17
+# speaker = L2
+# text = tu es sûr que je regardais ça avec Flora ?
+1	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=20460|WordAlignmentEnd=20615
+2	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	cop	_	WordAlignmentBegin=20615|WordAlignmentEnd=20771
+3	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=20771|WordAlignmentEnd=20926
+4	que	que	SCONJ	_	_	6	mark	_	WordAlignmentBegin=20926|WordAlignmentEnd=21082
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=21082|WordAlignmentEnd=21237
+6	regardais	regarder	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	3	ccomp	_	Exponence[Person]=Absent|WordAlignmentBegin=21237|WordAlignmentEnd=21393
+7	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=21393|WordAlignmentEnd=21548
+8	avec	avec	ADP	_	_	9	case	_	WordAlignmentBegin=21548|WordAlignmentEnd=21704
+9	Flora	Flora	PROPN	_	Gender=Fem|Number=Sing	6	obl:mod	_	Exponence[Gender]=Inherent|WordAlignmentBegin=21704|WordAlignmentEnd=21859
+10	?	?	PUNCT	_	_	3	punct	_	WordAlignmentBegin=21859|WordAlignmentEnd=21859
+
+# sent_id = ParisStories_2022_2_générationsXY__18
+# speaker = L2
+# text = ça m'étonnerait.
+1	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=22325|WordAlignmentEnd=22755
+2	m'	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs	3	obj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=22755|WordAlignmentEnd=23186
+3	étonnerait	étonner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|Exponence[Person]=Absent|SpaceAfter=No|WordAlignmentBegin=23186|WordAlignmentEnd=23616
+4	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=23616|WordAlignmentEnd=23616
+
+# sent_id = ParisStories_2022_2_générationsXY__19
+# speaker = L1
+# text = euh.
+1	euh	euh	INTJ	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=22336|WordAlignmentEnd=23309
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=23309|WordAlignmentEnd=23309
+
+# sent_id = ParisStories_2022_2_générationsXY__20
+# speaker = L1
+# text = et je sais qu'on était quatre et qu'il y avait Nicolas et toi et moi.
+1	et	et	CCONJ	_	_	3	cc	_	WordAlignmentBegin=23619|WordAlignmentEnd=23789
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=23789|WordAlignmentEnd=23959
+3	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=23959|WordAlignmentEnd=24129
+4	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No|WordAlignmentBegin=24129|WordAlignmentEnd=24300
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=24300|WordAlignmentEnd=24470
+6	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	cop	_	WordAlignmentBegin=24470|WordAlignmentEnd=24640
+7	quatre	quatre	NUM	_	ExtPos=PRON|Number=Plur	3	ccomp	_	Exponence[Number]=Inherent|WordAlignmentBegin=24640|WordAlignmentEnd=24810
+8	et	et	CCONJ	_	_	12	cc	_	WordAlignmentBegin=24940|WordAlignmentEnd=25094
+9	qu'	que	SCONJ	_	_	12	mark	_	SpaceAfter=No|WordAlignmentBegin=25094|WordAlignmentEnd=25248
+10	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=25248|WordAlignmentEnd=25402
+11	y	y	PRON	_	Person=3|PronType=Prs	12	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=25402|WordAlignmentEnd=25556
+12	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	conj	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=25556|WordAlignmentEnd=25710
+13	Nicolas	Nicolas	PROPN	_	_	12	obj	_	WordAlignmentBegin=25710|WordAlignmentEnd=25863
+14	et	et	CCONJ	_	_	15	cc	_	WordAlignmentBegin=25863|WordAlignmentEnd=26017
+15	toi	toi	PRON	_	Emph=Yes|Number=Sing|Person=2|PronType=Prs	13	conj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=26017|WordAlignmentEnd=26171
+16	et	et	CCONJ	_	_	17	cc	_	WordAlignmentBegin=26171|WordAlignmentEnd=26325
+17	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	13	conj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=26325|WordAlignmentEnd=26479
+18	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=26479|WordAlignmentEnd=26479
+
+# sent_id = ParisStories_2022_2_générationsXY__21
+# speaker = L2
+# text = c'est sûr qu'il y avait Nicolas, mais Flora, je pense pas, parce qu'elle devait être petite.
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	expl:subj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=26365|WordAlignmentEnd=26489
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	WordAlignmentBegin=26489|WordAlignmentEnd=26612
+3	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=26612|WordAlignmentEnd=26736
+4	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No|WordAlignmentBegin=26736|WordAlignmentEnd=26859
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=26859|WordAlignmentEnd=26983
+6	y	y	PRON	_	Person=3|PronType=Prs	7	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=26983|WordAlignmentEnd=27106
+7	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	advcl	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=27106|WordAlignmentEnd=27230
+8	Nicolas	Nicolas	PROPN	_	_	7	obj	_	SpaceAfter=No|WordAlignmentBegin=27230|WordAlignmentEnd=27353
+9	,	,	PUNCT	_	_	14	punct	_	WordAlignmentBegin=27353|WordAlignmentEnd=27353
+10	mais	mais	CCONJ	_	_	14	cc	_	WordAlignmentBegin=27353|WordAlignmentEnd=27477
+11	Flora	Flora	PROPN	_	Gender=Fem|Number=Sing	14	dislocated:obj	_	Exponence[Gender]=Inherent|SpaceAfter=No|WordAlignmentBegin=27477|WordAlignmentEnd=27600
+12	,	,	PUNCT	_	_	11	punct	_	WordAlignmentBegin=27600|WordAlignmentEnd=27600
+13	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=27600|WordAlignmentEnd=27794
+14	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	discourse	_	Exponence[Person]=Absent|WordAlignmentBegin=27794|WordAlignmentEnd=27988
+15	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	SpaceAfter=No|WordAlignmentBegin=27988|WordAlignmentEnd=28182
+16	,	,	PUNCT	_	_	20	punct	_	WordAlignmentBegin=28182|WordAlignmentEnd=28182
+17	parce	parce	ADV	_	ExtPos=SCONJ	20	mark	_	Idiom=Yes|WordAlignmentBegin=28182|WordAlignmentEnd=28376
+18	qu'	que	SCONJ	_	_	17	fixed	_	InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=28376|WordAlignmentEnd=28570
+19	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=28570|WordAlignmentEnd=28764
+20	devait	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	advcl	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=28764|WordAlignmentEnd=28958
+21	être	être	AUX	_	VerbForm=Inf	22	cop	_	Subject=SubjRaising|WordAlignmentBegin=28958|WordAlignmentEnd=29152
+22	petite	petit	ADJ	_	Gender=Fem|Number=Sing	20	xcomp	_	Exponence[Number]=Absent|HasSpokenGender=YesExceptSingWithLiaison|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=29152|WordAlignmentEnd=29346
+23	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=29346|WordAlignmentEnd=29346
+
+# sent_id = ParisStories_2022_2_générationsXY__22
+# speaker = L1
+# text = ouais, mais, euh, c'était l'époque où, euh, elle te suivait partout tout le temps, donc, euh.
+1	ouais	ouais	INTJ	_	_	10	discourse	_	SpaceAfter=No|WordAlignmentBegin=30180|WordAlignmentEnd=30448
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=30448|WordAlignmentEnd=30448
+3	mais	mais	CCONJ	_	_	10	cc	_	SpaceAfter=No|WordAlignmentBegin=30448|WordAlignmentEnd=30716
+4	,	,	PUNCT	_	_	10	punct	_	WordAlignmentBegin=30716|WordAlignmentEnd=30716
+5	euh	euh	INTJ	_	_	10	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=30716|WordAlignmentEnd=30984
+6	,	,	PUNCT	_	_	5	punct	_	WordAlignmentBegin=30984|WordAlignmentEnd=30984
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=30984|WordAlignmentEnd=31253
+8	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	cop	_	WordAlignmentBegin=31253|WordAlignmentEnd=31521
+9	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=31521|WordAlignmentEnd=31789
+10	époque	époque	NOUN	_	Gender=Fem|Number=Sing	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|WordAlignmentBegin=31789|WordAlignmentEnd=32057
+11	où	où	ADV	_	PronType=Rel	17	advmod	_	SpaceAfter=No|WordAlignmentBegin=32057|WordAlignmentEnd=32327
+12	,	,	PUNCT	_	_	11	punct	_	WordAlignmentBegin=32327|WordAlignmentEnd=32327
+13	euh	euh	INTJ	_	_	17	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=32327|WordAlignmentEnd=32596
+14	,	,	PUNCT	_	_	13	punct	_	WordAlignmentBegin=32596|WordAlignmentEnd=32596
+15	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=32596|WordAlignmentEnd=32866
+16	te	toi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=2|PronType=Prs	17	obj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=32866|WordAlignmentEnd=33135
+17	suivait	suivre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	acl:relcl	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=33135|WordAlignmentEnd=33405
+18	partout	partout	ADV	_	_	17	advmod	_	WordAlignmentBegin=33405|WordAlignmentEnd=33674
+19	tout	tout	ADV	_	_	21	advmod	_	WordAlignmentBegin=33674|WordAlignmentEnd=33944
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=33944|WordAlignmentEnd=34213
+21	temps	temps	NOUN	_	Gender=Masc|Number=Sing	17	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=34213|WordAlignmentEnd=34483
+22	,	,	PUNCT	_	_	23	punct	_	WordAlignmentBegin=34483|WordAlignmentEnd=34483
+23	donc	donc	ADV	_	_	17	discourse	_	SpaceAfter=No|WordAlignmentBegin=34483|WordAlignmentEnd=34752
+24	,	,	PUNCT	_	_	25	punct	_	WordAlignmentBegin=34752|WordAlignmentEnd=34752
+25	euh	euh	INTJ	_	_	23	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=34752|WordAlignmentEnd=35022
+26	.	.	PUNCT	_	_	10	punct	_	WordAlignmentBegin=35022|WordAlignmentEnd=35022
+
+# sent_id = ParisStories_2022_2_générationsXY__23
+# speaker = L2
+# text = ouais, peut-être.
+1	ouais	ouais	INTJ	_	_	3	discourse	_	SpaceAfter=No|WordAlignmentBegin=36304|WordAlignmentEnd=36698
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=36698|WordAlignmentEnd=36698
+3	peut-être	peut-être	ADV	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=36698|WordAlignmentEnd=37091
+4	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=37091|WordAlignmentEnd=37091
+
+# sent_id = ParisStories_2022_2_générationsXY__24
+# speaker = L2
+# text = mais elle avait beaucoup peur de beaucoup de trucs, tu t'en souviens ?
+1	mais	mais	CCONJ	_	_	3	cc	_	WordAlignmentBegin=37785|WordAlignmentEnd=37980
+2	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=37980|WordAlignmentEnd=38175
+3	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=38175|WordAlignmentEnd=38370
+4	beaucoup	beaucoup	ADV	_	_	3	advmod	_	WordAlignmentBegin=38370|WordAlignmentEnd=38565
+5	peur	peur	NOUN	_	Gender=Fem|Number=Sing	3	obj:lvc	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=38565|WordAlignmentEnd=38761
+6	de	de	ADP	_	_	7	case	_	WordAlignmentBegin=38761|WordAlignmentEnd=38956
+7	beaucoup	beaucoup	ADV	_	_	5	advmod	_	WordAlignmentBegin=38956|WordAlignmentEnd=39151
+8	de	de	ADP	_	_	9	case	_	WordAlignmentBegin=39151|WordAlignmentEnd=39346
+9	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	7	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=39346|WordAlignmentEnd=39541
+10	,	,	PUNCT	_	_	14	punct	_	WordAlignmentBegin=39541|WordAlignmentEnd=39541
+11	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	14	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=39541|WordAlignmentEnd=39689
+12	t'	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	14	expl:comp	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=39689|WordAlignmentEnd=39837
+13	en	en	PRON	_	Person=3|PronType=Prs	14	obj	_	Exponence[Person]=Inherent|WordAlignmentBegin=39837|WordAlignmentEnd=39984
+14	souviens	souvenir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	discourse:tag	_	Exponence[Person]=Absent|WordAlignmentBegin=39984|WordAlignmentEnd=40132
+15	?	?	PUNCT	_	_	3	punct	_	WordAlignmentBegin=40132|WordAlignmentEnd=40132
+
+# sent_id = ParisStories_2022_2_générationsXY__25
+# speaker = L1
+# text = ah ?
+1	ah	ah	INTJ	_	_	0	root	_	Backchannel=ParisStories_2022_2_générationsXY__24::3|WordAlignmentBegin=40560|WordAlignmentEnd=40981
+2	?	?	PUNCT	_	_	1	punct	_	WordAlignmentBegin=40981|WordAlignmentEnd=40981
+
+# sent_id = ParisStories_2022_2_générationsXY__26
+# speaker = L2
+# text = et moi, j'aimais que les films d'horreur.
+1	et	et	CCONJ	_	_	5	cc	_	WordAlignmentBegin=41087|WordAlignmentEnd=41251
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	5	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=41251|WordAlignmentEnd=41416
+3	,	,	PUNCT	_	_	2	punct	_	WordAlignmentBegin=41416|WordAlignmentEnd=41416
+4	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=41416|WordAlignmentEnd=41580
+5	aimais	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=41580|WordAlignmentEnd=41745
+6	que	que	ADV	_	Polarity=Neg	8	advmod	_	WordAlignmentBegin=41745|WordAlignmentEnd=41909
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=41909|WordAlignmentEnd=42074
+8	films	film	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=42074|WordAlignmentEnd=42238
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No|WordAlignmentBegin=42238|WordAlignmentEnd=42403
+10	horreur	horreur	NOUN	_	Gender=Fem|Number=Sing	8	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=42403|WordAlignmentEnd=42567
+11	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=42567|WordAlignmentEnd=42567
+
+# sent_id = ParisStories_2022_2_générationsXY__27
+# speaker = L2
+# text = tu sais, les jeux d'horreur, et tout.
+1	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=42572|WordAlignmentEnd=42687
+2	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	discourse	_	Exponence[Person]=Absent|SpaceAfter=No|WordAlignmentBegin=42687|WordAlignmentEnd=42802
+3	,	,	PUNCT	_	_	2	punct	_	WordAlignmentBegin=42802|WordAlignmentEnd=42802
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=42802|WordAlignmentEnd=42917
+5	jeux	jeu	NOUN	_	Gender=Masc|Number=Plur	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=42917|WordAlignmentEnd=43033
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No|WordAlignmentBegin=43033|WordAlignmentEnd=43148
+7	horreur	horreur	NOUN	_	Gender=Fem|Number=Sing	5	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=43148|WordAlignmentEnd=43263
+8	,	,	PUNCT	_	_	10	punct	_	WordAlignmentBegin=43263|WordAlignmentEnd=43263
+9	et	et	CCONJ	_	_	10	cc	_	WordAlignmentBegin=43263|WordAlignmentEnd=43378
+10	tout	tout	ADV	_	_	5	conj	_	SpaceAfter=No|WordAlignmentBegin=43378|WordAlignmentEnd=43493
+11	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=43493|WordAlignmentEnd=43493
+
+# sent_id = ParisStories_2022_2_générationsXY__28
+# speaker = L2
+# text = et à chaque fois qu'elle, elle jouait ou qu'elle faisait des trucs comme moi, bah, ses parents, ils l'engueulaient.
+1	et	et	CCONJ	_	_	26	cc	_	WordAlignmentBegin=43493|WordAlignmentEnd=43653
+2	à	à	ADP	_	_	4	case	_	WordAlignmentBegin=43653|WordAlignmentEnd=43653
+3	chaque	chaque	DET	_	Number=Sing|PronType=Ind	4	det	_	Exponence[Number]=Inherent|WordAlignmentBegin=43653|WordAlignmentEnd=43813
+4	fois	fois	NOUN	_	Gender=Fem|Number=Sing	26	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=43813|WordAlignmentEnd=43973
+5	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No|WordAlignmentBegin=43973|WordAlignmentEnd=44134
+6	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	reparandum	_	Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=44134|WordAlignmentEnd=44294
+7	,	,	PUNCT	_	_	6	punct	_	WordAlignmentBegin=44294|WordAlignmentEnd=44294
+8	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=44294|WordAlignmentEnd=44454
+9	jouait	jouer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	acl	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=44454|WordAlignmentEnd=44614
+10	ou	ou	CCONJ	_	_	13	cc	_	WordAlignmentBegin=44614|WordAlignmentEnd=44784
+11	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No|WordAlignmentBegin=44784|WordAlignmentEnd=44955
+12	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=44955|WordAlignmentEnd=45125
+13	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	conj	_	Exponence[Number]=Absent|Exponence[Person]=Absent|WordAlignmentBegin=45125|WordAlignmentEnd=45296
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	WordAlignmentBegin=45296|WordAlignmentEnd=45466
+15	trucs	truc	NOUN	_	Gender=Masc|Number=Plur	13	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=45466|WordAlignmentEnd=45636
+16	comme	comme	ADP	_	_	17	case	_	WordAlignmentBegin=45636|WordAlignmentEnd=45807
+17	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	15	nmod	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=45807|WordAlignmentEnd=45977
+18	,	,	PUNCT	_	_	19	punct	_	WordAlignmentBegin=45977|WordAlignmentEnd=45977
+19	bah	bah	INTJ	_	_	26	discourse	_	SpaceAfter=No|WordAlignmentBegin=45977|WordAlignmentEnd=46163
+20	,	,	PUNCT	_	_	19	punct	_	WordAlignmentBegin=46163|WordAlignmentEnd=46163
+21	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	22	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=46163|WordAlignmentEnd=46349
+22	parents	parent	NOUN	_	Gender=Masc|Number=Plur	26	dislocated:subj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=46349|WordAlignmentEnd=46535
+23	,	,	PUNCT	_	_	22	punct	_	WordAlignmentBegin=46535|WordAlignmentEnd=46535
+24	ils	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	26	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=46535|WordAlignmentEnd=46720
+25	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	26	obj	_	Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=46720|WordAlignmentEnd=46906
+26	engueulaient	engueuler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=46906|WordAlignmentEnd=47092
+27	.	.	PUNCT	_	_	26	punct	_	WordAlignmentBegin=47092|WordAlignmentEnd=47092
+
+# sent_id = ParisStories_2022_2_générationsXY__29
+# speaker = L2
+# text = parce que elle était pas censée faire comme moi.
+1	parce	parce	ADV	_	ExtPos=SCONJ	6	mark	_	Automated=Yes|Idiom=Yes|SingleSpeaker=Yes|WordAlignmentBegin=47092|WordAlignmentEnd=47403
+2	que	que	SCONJ	_	_	1	fixed	_	InIdiom=Yes|WordAlignmentBegin=47403|WordAlignmentEnd=47714
+3	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=48379|WordAlignmentEnd=48555
+4	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	_	WordAlignmentBegin=48555|WordAlignmentEnd=48731
+5	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	WordAlignmentBegin=48731|WordAlignmentEnd=48907
+6	censée	censé	ADJ	_	Gender=Fem|Number=Sing	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__28::26|Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=NotInThisDialect|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=48907|WordAlignmentEnd=49083
+7	faire	faire	VERB	_	VerbForm=Inf	6	xcomp	_	Subject=SubjRaising|WordAlignmentBegin=49083|WordAlignmentEnd=49259
+8	comme	comme	ADP	_	_	9	case	_	WordAlignmentBegin=49259|WordAlignmentEnd=49435
+9	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	7	obl:mod	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=49435|WordAlignmentEnd=49611
+10	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=49611|WordAlignmentEnd=49611
+
+# sent_id = ParisStories_2022_2_générationsXY__30
+# speaker = L1
+# text = oui.
+1	oui	oui	INTJ	_	_	0	root	_	Backchannel=ParisStories_2022_2_générationsXY__28::26|SpaceAfter=No|WordAlignmentBegin=48596|WordAlignmentEnd=49183
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=49183|WordAlignmentEnd=49183
+
+# sent_id = ParisStories_2022_2_générationsXY__31
+# speaker = L1
+# text = ouais, enfin, elle était pas soumise.
+1	ouais	ouais	INTJ	_	_	8	discourse	_	SpaceAfter=No|WordAlignmentBegin=50021|WordAlignmentEnd=50213
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=50213|WordAlignmentEnd=50213
+3	enfin	enfin	ADV	_	ExtPos=INTJ	8	discourse	_	SpaceAfter=No|WordAlignmentBegin=50213|WordAlignmentEnd=50404
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=50404|WordAlignmentEnd=50404
+5	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=50404|WordAlignmentEnd=50596
+6	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	WordAlignmentBegin=50596|WordAlignmentEnd=50788
+7	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	WordAlignmentBegin=50788|WordAlignmentEnd=50979
+8	soumise	soumettre	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	Exponence[Number]=Absent|PastPartHasSpokenGender=Yes|SpaceAfter=No|Status[Tense]=Denom|WordAlignmentBegin=50979|WordAlignmentEnd=51171
+9	.	.	PUNCT	_	_	8	punct	_	WordAlignmentBegin=51171|WordAlignmentEnd=51171
+
+# sent_id = ParisStories_2022_2_générationsXY__32
+# speaker = L1
+# text = ça va.
+1	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=51171|WordAlignmentEnd=51362
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|WordAlignmentBegin=51362|WordAlignmentEnd=51554
+3	.	.	PUNCT	_	_	2	punct	_	WordAlignmentBegin=51554|WordAlignmentEnd=51554
+
+# sent_id = ParisStories_2022_2_générationsXY__33
+# speaker = L2
+# text = bah, elle a quatre ans de moins quand même.
+1	bah	bah	INTJ	_	_	4	discourse	_	SpaceAfter=No|WordAlignmentBegin=51544|WordAlignmentEnd=51657
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=51657|WordAlignmentEnd=51657
+3	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=51657|WordAlignmentEnd=51769
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=51769|WordAlignmentEnd=51882
+5	quatre	quatre	NUM	_	Number=Plur	6	nummod	_	Exponence[Number]=Inherent|WordAlignmentBegin=51882|WordAlignmentEnd=51995
+6	ans	an	NOUN	_	Gender=Masc|Number=Plur	4	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|WordAlignmentBegin=51995|WordAlignmentEnd=52107
+7	de	de	ADP	_	_	8	case	_	WordAlignmentBegin=52107|WordAlignmentEnd=52220
+8	moins	moins	ADV	_	_	6	advmod	_	WordAlignmentBegin=52220|WordAlignmentEnd=52333
+9	quand	quand	SCONJ	_	ExtPos=ADV	4	advmod	_	Idiom=Yes|WordAlignmentBegin=52333|WordAlignmentEnd=52445
+10	même	même	ADV	_	_	9	fixed	_	InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=52445|WordAlignmentEnd=52558
+11	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=52558|WordAlignmentEnd=52558
+
+# sent_id = ParisStories_2022_2_générationsXY__34
+# speaker = L1
+# text = ouais, mais bon.
+1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=53121|WordAlignmentEnd=53501
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=53501|WordAlignmentEnd=53501
+3	mais	mais	CCONJ	_	_	1	cc	_	WordAlignmentBegin=53501|WordAlignmentEnd=53880
+4	bon	bon	INTJ	_	_	1	discourse	_	SpaceAfter=No|WordAlignmentBegin=53880|WordAlignmentEnd=54260
+5	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=54260|WordAlignmentEnd=54260
+
+# sent_id = ParisStories_2022_2_générationsXY__35
+# speaker = L1
+# text = on est quand même dans la même …
+1	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=54735|WordAlignmentEnd=54840
+2	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=54840|WordAlignmentEnd=54944
+3	quand	quand	SCONJ	_	ExtPos=ADV	2	advmod	_	Idiom=Yes|WordAlignmentBegin=54944|WordAlignmentEnd=55049
+4	même	même	ADV	_	_	3	fixed	_	InIdiom=Yes|WordAlignmentBegin=55049|WordAlignmentEnd=55153
+5	dans	dans	ADP	_	_	7	case	_	WordAlignmentBegin=55153|WordAlignmentEnd=55258
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=55258|WordAlignmentEnd=55362
+7	même	même	NOUN	_	Gender=Fem|Number=Sing	2	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=55362|WordAlignmentEnd=55467
+8	…	…	PUNCT	_	_	2	punct	_	WordAlignmentBegin=55467|WordAlignmentEnd=55467
+
+# sent_id = ParisStories_2022_2_générationsXY__36
+# speaker = L1
+# text = est-ce qu'on est dans la même génération ?
+1	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	SpaceAfter=No|WordAlignmentBegin=55467|WordAlignmentEnd=55593
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=55593|WordAlignmentEnd=55719
+3	qu'	que	SCONJ	_	_	5	mark	_	SpaceAfter=No|WordAlignmentBegin=55719|WordAlignmentEnd=55845
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=55845|WordAlignmentEnd=55971
+5	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=55971|WordAlignmentEnd=56098
+6	dans	dans	ADP	_	_	9	case	_	WordAlignmentBegin=56098|WordAlignmentEnd=56224
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=56224|WordAlignmentEnd=56350
+8	même	même	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=56350|WordAlignmentEnd=56476
+9	génération	génération	NOUN	_	Gender=Fem|Number=Sing	5	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=56476|WordAlignmentEnd=56602
+10	?	?	PUNCT	_	_	5	punct	_	WordAlignmentBegin=56602|WordAlignmentEnd=56602
+
+# sent_id = ParisStories_2022_2_générationsXY__37
+# speaker = L1
+# text = je sais pas.
+1	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=56602|WordAlignmentEnd=56772
+2	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=56772|WordAlignmentEnd=56943
+3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	SpaceAfter=No|WordAlignmentBegin=56943|WordAlignmentEnd=57113
+4	.	.	PUNCT	_	_	2	punct	_	WordAlignmentBegin=57113|WordAlignmentEnd=57113
+
+# sent_id = ParisStories_2022_2_générationsXY__38
+# speaker = L2
+# text = oui.
+1	oui	oui	INTJ	_	_	0	root	_	Coconstruct=parataxis:answer::ParisStories_2022_2_générationsXY__36::1|SpaceAfter=No|WordAlignmentBegin=57120|WordAlignmentEnd=57327
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=57327|WordAlignmentEnd=57327
+
+# sent_id = ParisStories_2022_2_générationsXY__39
+# speaker = L2
+# text = quatre-vingt s~, euh, la génération, euh …
+1	quatre-vingt	quatre-vingt	NUM	_	ExtPos=PROPN	2	nmod	_	WordAlignmentBegin=58217|WordAlignmentEnd=58590
+2	s~	s~	X	_	_	7	reparandum	_	SpaceAfter=No|WordAlignmentBegin=58590|WordAlignmentEnd=58963
+3	,	,	PUNCT	_	_	4	punct	_	WordAlignmentBegin=58963|WordAlignmentEnd=58963
+4	euh	euh	INTJ	_	_	2	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=58963|WordAlignmentEnd=59337
+5	,	,	PUNCT	_	_	2	punct	_	WordAlignmentBegin=59337|WordAlignmentEnd=59337
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=59337|WordAlignmentEnd=59710
+7	génération	génération	NOUN	_	Gender=Fem|Number=Sing	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=59710|WordAlignmentEnd=60083
+8	,	,	PUNCT	_	_	9	punct	_	WordAlignmentBegin=60083|WordAlignmentEnd=60083
+9	euh	euh	INTJ	_	_	7	discourse:filler	_	WordAlignmentBegin=60083|WordAlignmentEnd=60456
+10	…	…	PUNCT	_	_	7	punct	_	WordAlignmentBegin=60456|WordAlignmentEnd=60456
+
+# sent_id = ParisStories_2022_2_générationsXY__40
+# speaker = L1
+# text = ouais.
+1	ouais	ouais	INTJ	_	_	0	root	_	Backchannel=ParisStories_2022_2_générationsXY__39::2|SpaceAfter=No|WordAlignmentBegin=58355|WordAlignmentEnd=58531
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=58531|WordAlignmentEnd=58531
+
+# sent_id = ParisStories_2022_2_générationsXY__41
+# speaker = L2
+# text = Z.
+1	Z	Z	PROPN	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=60607|WordAlignmentEnd=61211
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=61211|WordAlignmentEnd=61211
+
+# sent_id = ParisStories_2022_2_générationsXY__42
+# speaker = L1
+# text = X.
+1	X	X	PROPN	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=60610|WordAlignmentEnd=61207
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=61207|WordAlignmentEnd=61207
+
+# sent_id = ParisStories_2022_2_générationsXY__43
+# speaker = L1
+# text = non, on est pas Z, nous, hein.
+1	non	non	ADV	_	_	6	discourse	_	SpaceAfter=No|WordAlignmentBegin=61273|WordAlignmentEnd=61407
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=61407|WordAlignmentEnd=61407
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=61407|WordAlignmentEnd=61541
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	WordAlignmentBegin=61541|WordAlignmentEnd=61675
+5	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	WordAlignmentBegin=61675|WordAlignmentEnd=61809
+6	Z	Z	PROPN	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=61809|WordAlignmentEnd=61943
+7	,	,	PUNCT	_	_	8	punct	_	WordAlignmentBegin=61943|WordAlignmentEnd=61943
+8	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	6	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=61943|WordAlignmentEnd=62077
+9	,	,	PUNCT	_	_	10	punct	_	WordAlignmentBegin=62077|WordAlignmentEnd=62077
+10	hein	hein	INTJ	_	_	8	discourse	_	SpaceAfter=No|WordAlignmentBegin=62077|WordAlignmentEnd=62211
+11	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=62211|WordAlignmentEnd=62211
+
+# sent_id = ParisStories_2022_2_générationsXY__44
+# speaker = L2
+# text = si.
+1	si	si	ADV	_	_	0	root	_	Coconstruct=parataxis:answer::ParisStories_2022_2_générationsXY__43::4|SpaceAfter=No|WordAlignmentBegin=62356|WordAlignmentEnd=62639
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=62639|WordAlignmentEnd=62639
+
+# sent_id = ParisStories_2022_2_générationsXY__45
+# speaker = L1
+# text = enfin, Z.
+1	enfin	enfin	ADV	_	ExtPos=INTJ	3	discourse	_	SpaceAfter=No|WordAlignmentBegin=62952|WordAlignmentEnd=63097
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=63097|WordAlignmentEnd=63097
+3	Z	Z	PROPN	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=63097|WordAlignmentEnd=63241
+4	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=63241|WordAlignmentEnd=63241
+
+# sent_id = ParisStories_2022_2_générationsXY__46
+# speaker = L2
+# text = Z, c'est, c'est quatre-vingt-seize deux mille quatre.
+1	Z	Z	PROPN	_	_	7	dislocated:subj	_	SpaceAfter=No|WordAlignmentBegin=63211|WordAlignmentEnd=63454
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=63454|WordAlignmentEnd=63454
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=63454|WordAlignmentEnd=63697
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	reparandum	_	SpaceAfter=No|WordAlignmentBegin=63697|WordAlignmentEnd=63941
+5	,	,	PUNCT	_	_	4	punct	_	WordAlignmentBegin=63941|WordAlignmentEnd=63941
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=63941|WordAlignmentEnd=64184
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=64184|WordAlignmentEnd=64427
+8	quatre-vingt-seize	quatre-vingt-seize	NUM	_	ExtPos=PROPN	7	obl:mod	_	WordAlignmentBegin=64427|WordAlignmentEnd=64670
+9	deux	deux	NUM	_	_	8	conj	_	WordAlignmentBegin=64670|WordAlignmentEnd=64914
+10	mille	mille	NUM	_	_	9	flat	_	WordAlignmentBegin=64914|WordAlignmentEnd=65157
+11	quatre	quatre	NUM	_	Number=Plur	9	flat	_	Exponence[Number]=Inherent|SpaceAfter=No|WordAlignmentBegin=65157|WordAlignmentEnd=65400
+12	.	.	PUNCT	_	_	7	punct	_	WordAlignmentBegin=65400|WordAlignmentEnd=65400
+
+# sent_id = ParisStories_2022_2_générationsXY__47
+# speaker = L1
+# text = ah, on est les Z ?
+1	ah	ah	INTJ	_	_	6	discourse	_	SpaceAfter=No|WordAlignmentBegin=65231|WordAlignmentEnd=65423
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=65423|WordAlignmentEnd=65423
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=65423|WordAlignmentEnd=65615
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	WordAlignmentBegin=65615|WordAlignmentEnd=65806
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=65806|WordAlignmentEnd=65998
+6	Z	Z	PROPN	_	_	0	root	_	WordAlignmentBegin=65998|WordAlignmentEnd=66190
+7	?	?	PUNCT	_	_	6	punct	_	WordAlignmentBegin=66190|WordAlignmentEnd=66190
+
+# sent_id = ParisStories_2022_2_générationsXY__48
+# speaker = L2
+# text = mh.
+1	mh	mh	INTJ	_	_	0	root	_	Coconstruct=parataxis:answer::ParisStories_2022_2_générationsXY__47::4|SpaceAfter=No|WordAlignmentBegin=66180|WordAlignmentEnd=66374
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=66374|WordAlignmentEnd=66374
+
+# sent_id = ParisStories_2022_2_générationsXY__49
+# speaker = L1
+# text = excellent !
+1	excellent	excellent	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Number]=Absent|HasSpokenGender=YesExceptSingWithLiaison|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=66557|WordAlignmentEnd=66699
+2	!	!	PUNCT	_	_	1	punct	_	WordAlignmentBegin=66699|WordAlignmentEnd=66699
+
+# sent_id = ParisStories_2022_2_générationsXY__50
+# speaker = L1
+# text = parce que je pensais qu'on était pas Z.
+1	parce	parce	ADV	_	ExtPos=SCONJ	4	mark	_	Automated=Yes|Idiom=Yes|SingleSpeaker=Yes|WordAlignmentBegin=66699|WordAlignmentEnd=66841
+2	que	que	SCONJ	_	_	1	fixed	_	InIdiom=Yes|WordAlignmentBegin=66841|WordAlignmentEnd=66983
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=66983|WordAlignmentEnd=67125
+4	pensais	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__49::1|Exponence[Person]=Absent|WordAlignmentBegin=67125|WordAlignmentEnd=67268
+5	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No|WordAlignmentBegin=67268|WordAlignmentEnd=67410
+6	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=67410|WordAlignmentEnd=67552
+7	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	cop	_	WordAlignmentBegin=67552|WordAlignmentEnd=67694
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	WordAlignmentBegin=67694|WordAlignmentEnd=67836
+9	Z	Z	PROPN	_	_	4	ccomp	_	SpaceAfter=No|WordAlignmentBegin=67836|WordAlignmentEnd=67978
+10	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=67978|WordAlignmentEnd=67978
+
+# sent_id = ParisStories_2022_2_générationsXY__51
+# speaker = L1
+# text = je pensais qu'on était les, les Y ou les …
+1	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=67978|WordAlignmentEnd=68116
+2	pensais	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=68116|WordAlignmentEnd=68254
+3	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No|WordAlignmentBegin=68254|WordAlignmentEnd=68392
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=68392|WordAlignmentEnd=68530
+5	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	cop	_	WordAlignmentBegin=68530|WordAlignmentEnd=68668
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	reparandum	_	HasSpokenGender=OnlySingExceptWithLiaison|SpaceAfter=No|WordAlignmentBegin=68668|WordAlignmentEnd=68805
+7	,	,	PUNCT	_	_	6	punct	_	WordAlignmentBegin=68805|WordAlignmentEnd=68805
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=68805|WordAlignmentEnd=68943
+9	Y	Y	PROPN	_	_	2	ccomp	_	WordAlignmentBegin=68943|WordAlignmentEnd=69081
+10	ou	ou	CCONJ	_	_	11	cc	_	WordAlignmentBegin=69081|WordAlignmentEnd=69219
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	conj	_	HasSpokenGender=OnlySingExceptWithLiaison|Scrap=Yes|WordAlignmentBegin=69219|WordAlignmentEnd=69357
+12	…	…	PUNCT	_	_	2	punct	_	WordAlignmentBegin=69357|WordAlignmentEnd=69357
+
+# sent_id = ParisStories_2022_2_générationsXY__52
+# speaker = L2
+# text = non, Y, c'est jusqu'à quatre-vingt-quinze.
+1	non	non	ADV	_	_	6	discourse	_	SpaceAfter=No|WordAlignmentBegin=69260|WordAlignmentEnd=69482
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=69482|WordAlignmentEnd=69482
+3	Y	Y	PROPN	_	_	6	dislocated:subj	_	SpaceAfter=No|WordAlignmentBegin=69482|WordAlignmentEnd=69704
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=69704|WordAlignmentEnd=69704
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=69704|WordAlignmentEnd=69926
+6	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=69926|WordAlignmentEnd=70147
+7	jusqu'	jusque	ADP	_	_	9	case	_	SpaceAfter=No|WordAlignmentBegin=70147|WordAlignmentEnd=70369
+8	à	à	ADP	_	_	9	case	_	WordAlignmentBegin=70369|WordAlignmentEnd=70369
+9	quatre-vingt-quinze	quatre-vingt-quinze	NUM	_	ExtPos=PROPN	6	obl:arg	_	SpaceAfter=No|WordAlignmentBegin=70369|WordAlignmentEnd=70591
+10	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=70813|WordAlignmentEnd=70813
+
+# sent_id = ParisStories_2022_2_générationsXY__53
+# speaker = L1
+# text = ouais, ok, parce que moi, j'ai l'impression de plus être avec les Y qu'avec les, les Z, au final.
+1	ouais	ouais	INTJ	_	_	10	discourse	_	SpaceAfter=No|WordAlignmentBegin=71327|WordAlignmentEnd=71483
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=71483|WordAlignmentEnd=71483
+3	ok	ok	ADV	_	_	10	discourse	_	SpaceAfter=No|WordAlignmentBegin=71483|WordAlignmentEnd=71640
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=71640|WordAlignmentEnd=71640
+5	parce	parce	ADV	_	ExtPos=SCONJ	10	mark	_	Automated=Yes|Idiom=Yes|WordAlignmentBegin=71640|WordAlignmentEnd=71796
+6	que	que	SCONJ	_	_	5	fixed	_	InIdiom=Yes|WordAlignmentBegin=71796|WordAlignmentEnd=71953
+7	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	10	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=71953|WordAlignmentEnd=72109
+8	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=72109|WordAlignmentEnd=72109
+9	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=72109|WordAlignmentEnd=72266
+10	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__52::6|WordAlignmentBegin=72266|WordAlignmentEnd=72422
+11	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=72422|WordAlignmentEnd=72579
+12	impression	impression	NOUN	_	Gender=Fem|Number=Sing	10	obj:lvc	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|WordAlignmentBegin=72579|WordAlignmentEnd=72735
+13	de	de	ADP	_	_	15	mark	_	WordAlignmentBegin=72735|WordAlignmentEnd=72902
+14	plus	plus	ADV	_	_	15	advmod	_	WordAlignmentBegin=72902|WordAlignmentEnd=73068
+15	être	être	VERB	_	VerbForm=Inf	12	acl	_	Subject=SubjRaising|WordAlignmentBegin=73068|WordAlignmentEnd=73235
+16	avec	avec	ADP	_	_	18	case	_	WordAlignmentBegin=73235|WordAlignmentEnd=73401
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=73401|WordAlignmentEnd=73568
+18	Y	Y	PROPN	_	_	15	obl:arg	_	WordAlignmentBegin=73568|WordAlignmentEnd=73734
+19	qu'	que	SCONJ	_	_	24	mark	_	SpaceAfter=No|WordAlignmentBegin=73734|WordAlignmentEnd=73901
+20	avec	avec	ADP	_	_	24	case	_	WordAlignmentBegin=73901|WordAlignmentEnd=74067
+21	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	reparandum	_	HasSpokenGender=OnlySingExceptWithLiaison|SpaceAfter=No|WordAlignmentBegin=74067|WordAlignmentEnd=74348
+22	,	,	PUNCT	_	_	21	punct	_	WordAlignmentBegin=74348|WordAlignmentEnd=74348
+23	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	24	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=74348|WordAlignmentEnd=74629
+24	Z	Z	PROPN	_	_	15	advcl	_	SpaceAfter=No|WordAlignmentBegin=74629|WordAlignmentEnd=74909
+25	,	,	PUNCT	_	_	28	punct	_	WordAlignmentBegin=74909|WordAlignmentEnd=74909
+26-27	au	_	_	_	_	_	_	_	_
+26	à	à	ADP	_	_	28	case	_	WordAlignmentBegin=74909|WordAlignmentEnd=75190
+27	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	final	final	NOUN	_	Gender=Masc|Number=Sing	15	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=75190|WordAlignmentEnd=75471
+29	.	.	PUNCT	_	_	10	punct	_	WordAlignmentBegin=75471|WordAlignmentEnd=75471
+
+# sent_id = ParisStories_2022_2_générationsXY__54
+# speaker = L2
+# text = hm, j'ai l'impression d'être plus avec les Z, hein.
+1	hm	hm	INTJ	_	_	4	discourse	_	SpaceAfter=No|WordAlignmentBegin=74878|WordAlignmentEnd=75012
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=75012|WordAlignmentEnd=75012
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=75012|WordAlignmentEnd=75147
+4	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=75147|WordAlignmentEnd=75281
+5	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=75281|WordAlignmentEnd=75415
+6	impression	impression	NOUN	_	Gender=Fem|Number=Sing	4	obj:lvc	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|WordAlignmentBegin=75415|WordAlignmentEnd=75549
+7	d'	de	ADP	_	_	8	mark	_	SpaceAfter=No|WordAlignmentBegin=75549|WordAlignmentEnd=75684
+8	être	être	VERB	_	VerbForm=Inf	6	acl	_	Subject=SubjRaising|WordAlignmentBegin=75684|WordAlignmentEnd=75818
+9	plus	plus	ADV	_	_	12	advmod	_	WordAlignmentBegin=75818|WordAlignmentEnd=75952
+10	avec	avec	ADP	_	_	12	case	_	WordAlignmentBegin=75952|WordAlignmentEnd=76086
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=76086|WordAlignmentEnd=76221
+12	Z	Z	PROPN	_	_	8	obl:arg	_	SpaceAfter=No|WordAlignmentBegin=76221|WordAlignmentEnd=76355
+13	,	,	PUNCT	_	_	14	punct	_	WordAlignmentBegin=76355|WordAlignmentEnd=76355
+14	hein	hein	INTJ	_	_	12	discourse	_	SpaceAfter=No|WordAlignmentBegin=76355|WordAlignmentEnd=76489
+15	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=76489|WordAlignmentEnd=76489
+
+# sent_id = ParisStories_2022_2_générationsXY__55
+# speaker = L1
+# text = bah, en fait, moi c'est juste que après je sais …
+1	bah	bah	INTJ	_	_	13	discourse	_	SpaceAfter=No|WordAlignmentBegin=76759|WordAlignmentEnd=76964
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=76964|WordAlignmentEnd=76964
+3	en	en	ADP	_	ExtPos=ADV	13	discourse	_	Idiom=Yes|WordAlignmentBegin=76964|WordAlignmentEnd=77168
+4	fait	fait	NOUN	_	Gender=Masc|Number=Sing	3	fixed	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=77168|WordAlignmentEnd=77373
+5	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=77373|WordAlignmentEnd=77373
+6	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	13	dislocated:mod	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=77373|WordAlignmentEnd=77578
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj:outer	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=77578|WordAlignmentEnd=77783
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	WordAlignmentBegin=77783|WordAlignmentEnd=77987
+9	juste	juste	ADV	_	_	13	advmod	_	WordAlignmentBegin=77987|WordAlignmentEnd=78192
+10	que	que	SCONJ	_	_	13	mark	_	WordAlignmentBegin=78192|WordAlignmentEnd=78438
+11	après	après	ADP	_	_	13	dep	_	WordAlignmentBegin=78438|WordAlignmentEnd=78684
+12	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=78684|WordAlignmentEnd=78930
+13	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=78930|WordAlignmentEnd=79176
+14	…	…	PUNCT	_	_	13	punct	_	WordAlignmentBegin=79176|WordAlignmentEnd=79176
+
+# sent_id = ParisStories_2022_2_générationsXY__56
+# speaker = L1
+# text = non.
+1	non	non	ADV	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=79176|WordAlignmentEnd=79422
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=79422|WordAlignmentEnd=79422
+
+# sent_id = ParisStories_2022_2_générationsXY__57
+# speaker = L1
+# text = parce que moi, je parle de ça.
+1	parce	parce	ADV	_	ExtPos=SCONJ	6	mark	_	Automated=Yes|Idiom=Yes|SingleSpeaker=Yes|WordAlignmentBegin=79422|WordAlignmentEnd=79566
+2	que	que	SCONJ	_	_	1	fixed	_	InIdiom=Yes|WordAlignmentBegin=79566|WordAlignmentEnd=79711
+3	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=79711|WordAlignmentEnd=79855
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=79855|WordAlignmentEnd=79855
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=79855|WordAlignmentEnd=80000
+6	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__56::1|Exponence[Person]=Absent|WordAlignmentBegin=80000|WordAlignmentEnd=80144
+7	de	de	ADP	_	_	8	case	_	WordAlignmentBegin=80144|WordAlignmentEnd=80289
+8	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=80289|WordAlignmentEnd=80433
+9	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=80433|WordAlignmentEnd=80433
+
+# sent_id = ParisStories_2022_2_générationsXY__58
+# speaker = L1
+# text = mais c'est, je pense aux filles que je garde quand je, quand je pense à Z.
+1	mais	mais	CCONJ	_	_	6	cc	_	WordAlignmentBegin=80433|WordAlignmentEnd=80558
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=80558|WordAlignmentEnd=80683
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	reparandum	_	SpaceAfter=No|WordAlignmentBegin=80683|WordAlignmentEnd=80808
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=80808|WordAlignmentEnd=80808
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=80808|WordAlignmentEnd=80933
+6	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=80933|WordAlignmentEnd=81059
+7-8	aux	_	_	_	_	_	_	_	_
+7	à	à	ADP	_	_	9	case	_	WordAlignmentBegin=81059|WordAlignmentEnd=81184
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	filles	fille	NOUN	_	Gender=Fem|Number=Plur	6	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=81184|WordAlignmentEnd=81309
+10	que	que	PRON	_	PronType=Rel	12	obj	_	WordAlignmentBegin=81309|WordAlignmentEnd=81434
+11	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=81434|WordAlignmentEnd=81559
+12	garde	garder	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	Exponence[Person]=Absent|WordAlignmentBegin=81559|WordAlignmentEnd=81684
+13	quand	quand	SCONJ	_	_	14	case	_	WordAlignmentBegin=81684|WordAlignmentEnd=81869
+14	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	reparandum	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Promotion=subj|SpaceAfter=No|WordAlignmentBegin=81869|WordAlignmentEnd=82055
+15	,	,	PUNCT	_	_	14	punct	_	WordAlignmentBegin=82055|WordAlignmentEnd=82055
+16	quand	quand	SCONJ	_	_	18	mark	_	WordAlignmentBegin=82055|WordAlignmentEnd=82240
+17	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=82240|WordAlignmentEnd=82425
+18	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	advcl	_	Exponence[Person]=Absent|WordAlignmentBegin=82425|WordAlignmentEnd=82611
+19	à	à	ADP	_	_	20	case	_	WordAlignmentBegin=82611|WordAlignmentEnd=82611
+20	Z	Z	PROPN	_	_	18	obl:arg	_	SpaceAfter=No|WordAlignmentBegin=82611|WordAlignmentEnd=82796
+21	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=82796|WordAlignmentEnd=82796
+
+# sent_id = ParisStories_2022_2_générationsXY__59
+# speaker = L2
+# text = bah, oui, mais on est dans leur génération.
+1	bah	bah	INTJ	_	_	7	discourse	_	SpaceAfter=No|WordAlignmentBegin=83257|WordAlignmentEnd=83459
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=83459|WordAlignmentEnd=83459
+3	oui	oui	INTJ	_	_	7	discourse	_	SpaceAfter=No|WordAlignmentBegin=83459|WordAlignmentEnd=83662
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=83662|WordAlignmentEnd=83662
+5	mais	mais	CCONJ	_	_	7	cc	_	WordAlignmentBegin=83662|WordAlignmentEnd=83864
+6	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	Exponence[Gender]=Absent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=83864|WordAlignmentEnd=84067
+7	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=84067|WordAlignmentEnd=84269
+8	dans	dans	ADP	_	_	10	case	_	WordAlignmentBegin=84269|WordAlignmentEnd=84471
+9	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=84471|WordAlignmentEnd=84674
+10	génération	génération	NOUN	_	Gender=Masc|Number=Sing	7	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=84674|WordAlignmentEnd=84876
+11	.	.	PUNCT	_	_	7	punct	_	WordAlignmentBegin=84876|WordAlignmentEnd=84876
+
+# sent_id = ParisStories_2022_2_générationsXY__60
+# speaker = L2
+# text = c'est vingt ans, une génération.
+1	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=84964|WordAlignmentEnd=85136
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	WordAlignmentBegin=85136|WordAlignmentEnd=85308
+3	vingt	vingt	NUM	_	_	4	nummod	_	WordAlignmentBegin=85308|WordAlignmentEnd=85480
+4	ans	an	NOUN	_	Gender=Masc|Number=Plur	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=85480|WordAlignmentEnd=85651
+5	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=85651|WordAlignmentEnd=85651
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	WordAlignmentBegin=85651|WordAlignmentEnd=85823
+7	génération	génération	NOUN	_	Gender=Fem|Number=Sing	4	conj:reform	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=85823|WordAlignmentEnd=85995
+8	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=85995|WordAlignmentEnd=85995
+
+# sent_id = ParisStories_2022_2_générationsXY__61
+# speaker = L1
+# text = ouais, mais, en fait …
+1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No|WordAlignmentBegin=85095|WordAlignmentEnd=85447
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=85447|WordAlignmentEnd=85447
+3	mais	mais	CCONJ	_	_	5	cc	_	SpaceAfter=No|WordAlignmentBegin=85447|WordAlignmentEnd=85799
+4	,	,	PUNCT	_	_	5	punct	_	WordAlignmentBegin=85799|WordAlignmentEnd=85799
+5	en	en	ADP	_	ExtPos=ADV	1	conj	_	Idiom=Yes|WordAlignmentBegin=87008|WordAlignmentEnd=87216
+6	fait	fait	NOUN	_	Gender=Masc|Number=Sing	5	fixed	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|InIdiom=Yes|WordAlignmentBegin=87216|WordAlignmentEnd=87423
+7	…	…	PUNCT	_	_	1	punct	_	WordAlignmentBegin=87423|WordAlignmentEnd=87423
+
+# sent_id = ParisStories_2022_2_générationsXY__62
+# speaker = L1
+# text = ouais, c'est vrai.
+1	ouais	ouais	INTJ	_	_	5	discourse	_	SpaceAfter=No|WordAlignmentBegin=87567|WordAlignmentEnd=87718
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=87718|WordAlignmentEnd=87718
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=87718|WordAlignmentEnd=87869
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	WordAlignmentBegin=87869|WordAlignmentEnd=88020
+5	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=NotInThisDialect|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=88020|WordAlignmentEnd=88171
+6	.	.	PUNCT	_	_	5	punct	_	WordAlignmentBegin=88171|WordAlignmentEnd=88171
+
+# sent_id = ParisStories_2022_2_générationsXY__63
+# speaker = L1
+# text = mais il y a, euh, tu sais ce que c'est, une génération.
+1	mais	mais	CCONJ	_	_	4	cc	_	WordAlignmentBegin=88171|WordAlignmentEnd=88323
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=88323|WordAlignmentEnd=88474
+3	y	y	PRON	_	Person=3|PronType=Prs	4	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=88474|WordAlignmentEnd=88625
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|WordAlignmentBegin=88625|WordAlignmentEnd=88776
+5	,	,	PUNCT	_	_	6	punct	_	WordAlignmentBegin=88776|WordAlignmentEnd=88776
+6	euh	euh	INTJ	_	_	4	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=88776|WordAlignmentEnd=88927
+7	,	,	PUNCT	_	_	9	punct	_	WordAlignmentBegin=88927|WordAlignmentEnd=88927
+8	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	9	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=88927|WordAlignmentEnd=89068
+9	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	parataxis:parenth	_	Exponence[Person]=Absent|WordAlignmentBegin=89068|WordAlignmentEnd=89210
+10	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=89210|WordAlignmentEnd=89351
+11	que	que	PRON	_	PronType=Rel	10	acl:relcl	_	WordAlignmentBegin=89351|WordAlignmentEnd=89492
+12	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=89492|WordAlignmentEnd=89634
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	SpaceAfter=No|WordAlignmentBegin=89634|WordAlignmentEnd=89775
+14	,	,	PUNCT	_	_	16	punct	_	WordAlignmentBegin=89775|WordAlignmentEnd=89775
+15	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	WordAlignmentBegin=89775|WordAlignmentEnd=89916
+16	génération	génération	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=89916|WordAlignmentEnd=90058
+17	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=90058|WordAlignmentEnd=90058
+
+# sent_id = ParisStories_2022_2_générationsXY__64
+# speaker = L1
+# text = genre, tu sais quand tu es dans la même génération que quelqu'un.
+1	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	4	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=90058|WordAlignmentEnd=90199
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=90199|WordAlignmentEnd=90199
+3	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=90199|WordAlignmentEnd=90325
+4	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=90325|WordAlignmentEnd=90451
+5	quand	quand	SCONJ	_	_	7	mark	_	WordAlignmentBegin=90451|WordAlignmentEnd=90577
+6	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	7	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=90577|WordAlignmentEnd=90703
+7	es	être	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	ccomp	_	WordAlignmentBegin=90703|WordAlignmentEnd=90829
+8	dans	dans	ADP	_	_	11	case	_	WordAlignmentBegin=90829|WordAlignmentEnd=90956
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=90956|WordAlignmentEnd=91082
+10	même	même	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=91082|WordAlignmentEnd=91208
+11	génération	génération	NOUN	_	Gender=Fem|Number=Sing	7	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=91208|WordAlignmentEnd=91334
+12	que	que	SCONJ	_	_	13	case	_	WordAlignmentBegin=91334|WordAlignmentEnd=91460
+13	quelqu'un	quelqu'un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=91460|WordAlignmentEnd=91586
+14	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=91586|WordAlignmentEnd=91586
+
+# sent_id = ParisStories_2022_2_générationsXY__65
+# speaker = L1
+# text = tu le ressens normalement.
+1	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=91586|WordAlignmentEnd=91820
+2	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	Exponence[Person]=Inherent|WordAlignmentBegin=91820|WordAlignmentEnd=92053
+3	ressens	ressentir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=92053|WordAlignmentEnd=92287
+4	normalement	normalement	ADV	_	_	3	advmod	_	SpaceAfter=No|WordAlignmentBegin=92287|WordAlignmentEnd=92520
+5	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=92520|WordAlignmentEnd=92520
+
+# sent_id = ParisStories_2022_2_générationsXY__66
+# speaker = L1
+# text = genre, moi, je sais que je me sens dans la même génération jusqu'aux personnes qui ont, genre, ouais, vingt-cinq, vingt-six ans.
+1	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	6	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=92520|WordAlignmentEnd=92747
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=92747|WordAlignmentEnd=92747
+3	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=92747|WordAlignmentEnd=92974
+4	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=92974|WordAlignmentEnd=92974
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=92974|WordAlignmentEnd=93202
+6	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=93202|WordAlignmentEnd=93429
+7	que	que	SCONJ	_	_	10	mark	_	WordAlignmentBegin=93429|WordAlignmentEnd=93656
+8	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=94125|WordAlignmentEnd=94312
+9	me	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	10	obj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=94312|WordAlignmentEnd=94498
+10	sens	sentir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	ccomp	_	Exponence[Person]=Absent|WordAlignmentBegin=94498|WordAlignmentEnd=94685
+11	dans	dans	ADP	_	_	14	case	_	WordAlignmentBegin=94685|WordAlignmentEnd=94871
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=94871|WordAlignmentEnd=95058
+13	même	même	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=95058|WordAlignmentEnd=95244
+14	génération	génération	NOUN	_	Gender=Fem|Number=Sing	10	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=95244|WordAlignmentEnd=95431
+15	jusqu'	jusque	ADP	_	_	18	case	_	SpaceAfter=No|WordAlignmentBegin=95431|WordAlignmentEnd=95819
+16-17	aux	_	_	_	_	_	_	_	_
+16	à	à	ADP	_	_	18	case	_	WordAlignmentBegin=95819|WordAlignmentEnd=96206
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	personnes	personne	NOUN	_	Gender=Fem|Number=Plur	10	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=96206|WordAlignmentEnd=96594
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	WordAlignmentBegin=96594|WordAlignmentEnd=96808
+20	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	SpaceAfter=No|WordAlignmentBegin=96808|WordAlignmentEnd=97023
+21	,	,	PUNCT	_	_	22	punct	_	WordAlignmentBegin=97023|WordAlignmentEnd=97023
+22	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	20	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=97023|WordAlignmentEnd=97237
+23	,	,	PUNCT	_	_	24	punct	_	WordAlignmentBegin=97237|WordAlignmentEnd=97237
+24	ouais	ouais	INTJ	_	_	20	discourse	_	SpaceAfter=No|WordAlignmentBegin=97237|WordAlignmentEnd=97452
+25	,	,	PUNCT	_	_	24	punct	_	WordAlignmentBegin=97452|WordAlignmentEnd=97452
+26	vingt-cinq	vingt-cinq	NUM	_	Number=Plur	29	nummod	_	Exponence[Number]=Inherent|SpaceAfter=No|WordAlignmentBegin=97452|WordAlignmentEnd=97666
+27	,	,	PUNCT	_	_	28	punct	_	WordAlignmentBegin=97880|WordAlignmentEnd=97880
+28	vingt-six	vingt-six	NUM	_	Number=Plur	26	conj:reform	_	Exponence[Number]=Inherent|WordAlignmentBegin=97880|WordAlignmentEnd=98095
+29	ans	an	NOUN	_	Gender=Masc|Number=Plur	20	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=98095|WordAlignmentEnd=98309
+30	.	.	PUNCT	_	_	6	punct	_	WordAlignmentBegin=98309|WordAlignmentEnd=98309
+
+# sent_id = ParisStories_2022_2_générationsXY__67
+# speaker = L2
+# text = ouais.
+1	ouais	ouais	INTJ	_	_	0	root	_	Backchannel=ParisStories_2022_2_générationsXY__66::6|SpaceAfter=No|WordAlignmentBegin=99437|WordAlignmentEnd=99854
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=99854|WordAlignmentEnd=99854
+
+# sent_id = ParisStories_2022_2_générationsXY__68
+# speaker = L1
+# text = parce qu'en fait, pour moi, le truc qui fait une génération, c'est vraiment, genre, euh.
+1	parce	parce	ADV	_	ExtPos=SCONJ	17	mark	_	Automated=Yes|Idiom=Yes|WordAlignmentBegin=99885|WordAlignmentEnd=100067
+2	qu'	que	SCONJ	_	_	1	fixed	_	InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=100067|WordAlignmentEnd=100250
+3	en	en	ADP	_	ExtPos=ADV	17	discourse	_	Idiom=Yes|WordAlignmentBegin=100250|WordAlignmentEnd=100432
+4	fait	fait	NOUN	_	Gender=Masc|Number=Sing	3	fixed	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|InIdiom=Yes|SpaceAfter=No|WordAlignmentBegin=100432|WordAlignmentEnd=100614
+5	,	,	PUNCT	_	_	3	punct	_	WordAlignmentBegin=100614|WordAlignmentEnd=100614
+6	pour	pour	ADP	_	_	7	case	_	WordAlignmentBegin=100614|WordAlignmentEnd=100797
+7	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	17	obl:mod	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=100797|WordAlignmentEnd=100979
+8	,	,	PUNCT	_	_	7	punct	_	WordAlignmentBegin=100979|WordAlignmentEnd=100979
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=100979|WordAlignmentEnd=101158
+10	truc	truc	NOUN	_	Gender=Masc|Number=Sing	17	dislocated:subj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=101158|WordAlignmentEnd=101337
+11	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	WordAlignmentBegin=101337|WordAlignmentEnd=101517
+12	fait	faire	VERB	_	Gender=Masc|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	Exponence[Person]=Absent|WordAlignmentBegin=101517|WordAlignmentEnd=101696
+13	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	WordAlignmentBegin=101696|WordAlignmentEnd=101875
+14	génération	génération	NOUN	_	Gender=Fem|Number=Sing	12	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=101875|WordAlignmentEnd=102054
+15	,	,	PUNCT	_	_	10	punct	_	WordAlignmentBegin=102054|WordAlignmentEnd=102054
+16	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=102157|WordAlignmentEnd=102327
+17	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Coconstruct=mod::ParisStories_2022_2_générationsXY__67::1|WordAlignmentBegin=102327|WordAlignmentEnd=102497
+18	vraiment	vraiment	ADV	_	_	17	advmod	_	SpaceAfter=No|WordAlignmentBegin=102497|WordAlignmentEnd=102666
+19	,	,	PUNCT	_	_	20	punct	_	WordAlignmentBegin=102666|WordAlignmentEnd=102666
+20	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	17	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=102666|WordAlignmentEnd=102836
+21	,	,	PUNCT	_	_	22	punct	_	WordAlignmentBegin=102836|WordAlignmentEnd=102836
+22	euh	euh	INTJ	_	_	17	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=102836|WordAlignmentEnd=103006
+23	.	.	PUNCT	_	_	17	punct	_	WordAlignmentBegin=103006|WordAlignmentEnd=103006
+
+# sent_id = ParisStories_2022_2_générationsXY__69
+# speaker = L2
+# text = les références et tout ?
+1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=102975|WordAlignmentEnd=103167
+2	références	référence	NOUN	_	Gender=Fem|Number=Plur	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=103167|WordAlignmentEnd=103359
+3	et	et	CCONJ	_	_	4	cc	_	WordAlignmentBegin=103359|WordAlignmentEnd=103550
+4	tout	tout	ADV	_	_	2	conj	_	WordAlignmentBegin=103550|WordAlignmentEnd=103742
+5	?	?	PUNCT	_	_	2	punct	_	WordAlignmentBegin=103742|WordAlignmentEnd=103742
+
+# sent_id = ParisStories_2022_2_générationsXY__70
+# speaker = L1
+# text = ouais.
+1	ouais	ouais	INTJ	_	_	0	root	_	Coconstruct=parataxis:answer::ParisStories_2022_2_générationsXY__69::2|SpaceAfter=No|WordAlignmentBegin=103980|WordAlignmentEnd=104160
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=104160|WordAlignmentEnd=104160
+
+# sent_id = ParisStories_2022_2_générationsXY__71
+# speaker = L1
+# text = à l'enfance.
+1	à	à	ADP	_	_	3	case	_	WordAlignmentBegin=104160|WordAlignmentEnd=104160
+2	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=104160|WordAlignmentEnd=104340
+3	enfance	enfance	NOUN	_	Gender=Fem|Number=Sing	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=104340|WordAlignmentEnd=104521
+4	.	.	PUNCT	_	_	3	punct	_	WordAlignmentBegin=104521|WordAlignmentEnd=104521
+
+# sent_id = ParisStories_2022_2_générationsXY__72
+# speaker = L1
+# text = genre, tout ce qui t'a marqué dans l'enfance.
+1	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	4	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=104521|WordAlignmentEnd=104701
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=104701|WordAlignmentEnd=104701
+3	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=104701|WordAlignmentEnd=104881
+4	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=104881|WordAlignmentEnd=105061
+5	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	WordAlignmentBegin=105061|WordAlignmentEnd=105212
+6	t'	toi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=2|PronType=Prs	8	obj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=105212|WordAlignmentEnd=105364
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	WordAlignmentBegin=105364|WordAlignmentEnd=105515
+8	marqué	marquer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	acl:relcl	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|PastPartHasSpokenGender=NotInThisDialect|Status[Tense]=Denom|WordAlignmentBegin=105515|WordAlignmentEnd=105667
+9	dans	dans	ADP	_	_	11	case	_	WordAlignmentBegin=105667|WordAlignmentEnd=105818
+10	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=105818|WordAlignmentEnd=105970
+11	enfance	enfance	NOUN	_	Gender=Fem|Number=Sing	8	obl:mod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=105970|WordAlignmentEnd=106121
+12	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=106121|WordAlignmentEnd=106121
+
+# sent_id = ParisStories_2022_2_générationsXY__73
+# speaker = L2
+# text = mais justement, moi, je trouve que avec les gens qui ontvingt-six ans, il y a un truc qui …
+1	mais	mais	CCONJ	_	_	7	cc	_	WordAlignmentBegin=105847|WordAlignmentEnd=106031
+2	justement	justement	ADV	_	_	7	advmod	_	SpaceAfter=No|WordAlignmentBegin=106031|WordAlignmentEnd=106215
+3	,	,	PUNCT	_	_	2	punct	_	WordAlignmentBegin=106215|WordAlignmentEnd=106215
+4	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	7	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=106215|WordAlignmentEnd=106399
+5	,	,	PUNCT	_	_	4	punct	_	WordAlignmentBegin=106399|WordAlignmentEnd=106399
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=106399|WordAlignmentEnd=106583
+7	trouve	trouver	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Exponence[Person]=Absent|WordAlignmentBegin=106583|WordAlignmentEnd=106790
+8	que	que	SCONJ	_	_	19	mark	_	WordAlignmentBegin=106790|WordAlignmentEnd=106997
+9	avec	avec	ADP	_	_	11	case	_	WordAlignmentBegin=106997|WordAlignmentEnd=107205
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	HasSpokenGender=OnlySingExceptWithLiaison|WordAlignmentBegin=107205|WordAlignmentEnd=107412
+11	gens	gens	NOUN	_	Number=Plur	19	obl:mod	_	Exponence[Number]=Absent|WordAlignmentBegin=107412|WordAlignmentEnd=107619
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	WordAlignmentBegin=107619|WordAlignmentEnd=107826
+13	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	SpaceAfter=No|WordAlignmentBegin=107826|WordAlignmentEnd=108034
+14	vingt-six	vingt-six	NUM	_	Number=Plur	15	nummod	_	Exponence[Number]=Inherent|WordAlignmentBegin=108034|WordAlignmentEnd=108241
+15	ans	an	NOUN	_	Gender=Masc|Number=Plur	13	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=108241|WordAlignmentEnd=108448
+16	,	,	PUNCT	_	_	11	punct	_	WordAlignmentBegin=108448|WordAlignmentEnd=108448
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	expl:subj	_	Exponence[Person]=Inherent|WordAlignmentBegin=108448|WordAlignmentEnd=108696
+18	y	y	PRON	_	Person=3|PronType=Prs	19	expl:comp	_	Exponence[Person]=Inherent|WordAlignmentBegin=108696|WordAlignmentEnd=108944
+19	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	WordAlignmentBegin=108944|WordAlignmentEnd=109193
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	WordAlignmentBegin=109193|WordAlignmentEnd=109441
+21	truc	truc	NOUN	_	Gender=Masc|Number=Sing	19	obj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=109441|WordAlignmentEnd=109689
+22	qui	qui	PRON	_	PronType=Rel	21	dep	_	Scrap=Yes|WordAlignmentBegin=109689|WordAlignmentEnd=109937
+23	…	…	PUNCT	_	_	7	punct	_	WordAlignmentBegin=109937|WordAlignmentEnd=109937
+
+# sent_id = ParisStories_2022_2_générationsXY__74
+# speaker = L2
+# text = genre, ils ont des références que moi, j'ai pas.
+1	genre	genre	NOUN	_	ExtPos=INTJ|Gender=Masc|Number=Sing	4	discourse	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=110399|WordAlignmentEnd=110556
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=110556|WordAlignmentEnd=110556
+3	ils	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	Exponence[Person]=Inherent|WordAlignmentBegin=110556|WordAlignmentEnd=110713
+4	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=110713|WordAlignmentEnd=110870
+5	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	WordAlignmentBegin=110870|WordAlignmentEnd=111027
+6	références	référence	NOUN	_	Gender=Fem|Number=Plur	4	obl:arg	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=111027|WordAlignmentEnd=111184
+7	que	que	PRON	_	PronType=Rel	11	obj	_	WordAlignmentBegin=111184|WordAlignmentEnd=111341
+8	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	11	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=111341|WordAlignmentEnd=111498
+9	,	,	PUNCT	_	_	8	punct	_	WordAlignmentBegin=111498|WordAlignmentEnd=111498
+10	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=111498|WordAlignmentEnd=111655
+11	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	WordAlignmentBegin=111655|WordAlignmentEnd=111812
+12	pas	pas	ADV	_	Polarity=Neg	11	advmod	_	SpaceAfter=No|WordAlignmentBegin=111812|WordAlignmentEnd=111969
+13	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=111969|WordAlignmentEnd=111969
+
+# sent_id = ParisStories_2022_2_générationsXY__75
+# speaker = L1
+# text = comme quoi ?
+1	comme	comme	ADP	_	_	2	case	_	WordAlignmentBegin=112595|WordAlignmentEnd=112877
+2	quoi	quoi	PRON	_	PronType=Int	0	root	_	WordAlignmentBegin=112877|WordAlignmentEnd=113158
+3	?	?	PUNCT	_	_	2	punct	_	WordAlignmentBegin=113158|WordAlignmentEnd=113158
+
+# sent_id = ParisStories_2022_2_générationsXY__76
+# speaker = L2
+# text = bah, par exemple, par rapport à des dessins animés, euh, ou des chanteurs, ou …
+1	bah	bah	INTJ	_	_	7	discourse	_	SpaceAfter=No|WordAlignmentBegin=113218|WordAlignmentEnd=113454
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=113454|WordAlignmentEnd=113454
+3	par	par	ADP	_	_	4	case	_	WordAlignmentBegin=113454|WordAlignmentEnd=113690
+4	exemple	exemple	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|SpaceAfter=No|WordAlignmentBegin=113690|WordAlignmentEnd=113927
+5	,	,	PUNCT	_	_	4	punct	_	WordAlignmentBegin=113927|WordAlignmentEnd=113927
+6	par	par	ADP	_	_	7	case	_	WordAlignmentBegin=113927|WordAlignmentEnd=114163
+7	rapport	rapport	NOUN	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=114163|WordAlignmentEnd=114399
+8	à	à	ADP	_	_	10	case	_	WordAlignmentBegin=114399|WordAlignmentEnd=114399
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	WordAlignmentBegin=114399|WordAlignmentEnd=114635
+10	dessins	dessin	NOUN	_	Gender=Masc|Number=Plur	7	nmod	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|WordAlignmentBegin=114635|WordAlignmentEnd=114872
+11	animés	animé	ADJ	_	Gender=Masc|Number=Plur	10	amod	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=NotInThisDialect|HasSpokenNumber=OnlyWithLiaison|SpaceAfter=No|WordAlignmentBegin=114872|WordAlignmentEnd=115108
+12	,	,	PUNCT	_	_	13	punct	_	WordAlignmentBegin=115108|WordAlignmentEnd=115108
+13	euh	euh	INTJ	_	_	11	discourse:filler	_	SpaceAfter=No|WordAlignmentBegin=115108|WordAlignmentEnd=115344
+14	,	,	PUNCT	_	_	17	punct	_	WordAlignmentBegin=115344|WordAlignmentEnd=115344
+15	ou	ou	CCONJ	_	_	17	cc	_	WordAlignmentBegin=115344|WordAlignmentEnd=115580
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	WordAlignmentBegin=115580|WordAlignmentEnd=115817
+17	chanteurs	chanteur	NOUN	_	Gender=Masc|Number=Plur	10	conj	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|SpaceAfter=No|WordAlignmentBegin=115817|WordAlignmentEnd=116053
+18	,	,	PUNCT	_	_	17	punct	_	WordAlignmentBegin=116053|WordAlignmentEnd=116053
+19	ou	ou	CCONJ	_	_	17	cc	_	WordAlignmentBegin=116053|WordAlignmentEnd=116289
+20	…	…	PUNCT	_	_	7	punct	_	WordAlignmentBegin=116289|WordAlignmentEnd=116289
+
+# sent_id = ParisStories_2022_2_générationsXY__77
+# speaker = L1
+# text = ouais, mais moi, je, moi, j'ai l'impression que si, tu vois, par rapport à …
+1	ouais	ouais	INTJ	_	_	11	discourse	_	SpaceAfter=No|WordAlignmentBegin=115272|WordAlignmentEnd=115459
+2	,	,	PUNCT	_	_	1	punct	_	WordAlignmentBegin=115459|WordAlignmentEnd=115459
+3	mais	mais	CCONJ	_	_	11	cc	_	WordAlignmentBegin=115459|WordAlignmentEnd=115645
+4	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Head=Position|SpaceAfter=No|WordAlignmentBegin=115645|WordAlignmentEnd=115832
+5	,	,	PUNCT	_	_	4	punct	_	WordAlignmentBegin=115832|WordAlignmentEnd=115832
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	reparandum	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|Promotion=subj|Scrap=Yes|SpaceAfter=No|WordAlignmentBegin=115832|WordAlignmentEnd=116018
+7	,	,	PUNCT	_	_	6	punct	_	WordAlignmentBegin=116018|WordAlignmentEnd=116018
+8	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	11	dislocated:subj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=116018|WordAlignmentEnd=116205
+9	,	,	PUNCT	_	_	8	punct	_	WordAlignmentBegin=116205|WordAlignmentEnd=116205
+10	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=116205|WordAlignmentEnd=116391
+11	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	WordAlignmentBegin=116391|WordAlignmentEnd=116578
+12	l'	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	Exponence[Gender]=Absent|HasSpokenGender=OnlySingExceptWithLiaison|LiaisonAfter=Yes|SpaceAfter=No|WordAlignmentBegin=116578|WordAlignmentEnd=116764
+13	impression	impression	NOUN	_	Gender=Fem|Number=Sing	11	obj:lvc	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|LiaisonPossibleBefore=Yes|WordAlignmentBegin=116764|WordAlignmentEnd=116951
+14	que	que	SCONJ	_	_	15	mark	_	WordAlignmentBegin=116951|WordAlignmentEnd=117137
+15	si	si	ADV	_	_	13	acl	_	SpaceAfter=No|WordAlignmentBegin=117137|WordAlignmentEnd=117324
+16	,	,	PUNCT	_	_	18	punct	_	WordAlignmentBegin=117324|WordAlignmentEnd=117324
+17	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	18	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=117352|WordAlignmentEnd=117510
+18	vois	voir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	15	discourse	_	Exponence[Person]=Absent|SpaceAfter=No|WordAlignmentBegin=117510|WordAlignmentEnd=117668
+19	,	,	PUNCT	_	_	20	punct	_	WordAlignmentBegin=117668|WordAlignmentEnd=117668
+20	par	par	ADP	_	ExtPos=ADV	15	advmod	_	Idiom=Yes|WordAlignmentBegin=117668|WordAlignmentEnd=117825
+21	rapport	rapport	NOUN	_	Gender=Masc|Number=Sing	20	fixed	_	Exponence[Gender]=Inherent|Exponence[Number]=Absent|InIdiom=Yes|WordAlignmentBegin=117825|WordAlignmentEnd=117983
+22	à	à	ADP	_	_	20	dep	_	WordAlignmentBegin=117983|WordAlignmentEnd=117983
+23	…	…	PUNCT	_	_	11	punct	_	WordAlignmentBegin=117983|WordAlignmentEnd=117983
+
+# sent_id = ParisStories_2022_2_générationsXY__78
+# speaker = L2
+# text = mais c'est bizarre parce que tu es plus jeune que moi.
+1	mais	mais	CCONJ	_	_	4	cc	_	WordAlignmentBegin=117714|WordAlignmentEnd=117805
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	Exponence[Gender]=Inherent|Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=117805|WordAlignmentEnd=117896
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	WordAlignmentBegin=117896|WordAlignmentEnd=117987
+4	bizarre	bizarre	ADJ	_	Gender=Masc|Number=Sing	0	root	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=117987|WordAlignmentEnd=118078
+5	parce	parce	ADV	_	ExtPos=SCONJ	10	mark	_	Idiom=Yes|WordAlignmentBegin=118078|WordAlignmentEnd=118169
+6	que	que	SCONJ	_	_	5	fixed	_	InIdiom=Yes|WordAlignmentBegin=118169|WordAlignmentEnd=118260
+7	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	10	nsubj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|WordAlignmentBegin=118260|WordAlignmentEnd=118351
+8	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	10	cop	_	WordAlignmentBegin=118351|WordAlignmentEnd=118442
+9	plus	plus	ADV	_	_	10	advmod	_	WordAlignmentBegin=118442|WordAlignmentEnd=118533
+10	jeune	jeune	ADJ	_	Gender=Masc|Number=Sing	4	advcl	_	Exponence[Gender]=Absent|Exponence[Number]=Absent|HasSpokenGender=No|HasSpokenNumber=OnlyWithLiaison|WordAlignmentBegin=118533|WordAlignmentEnd=118624
+11	que	que	SCONJ	_	_	12	case	_	WordAlignmentBegin=118624|WordAlignmentEnd=118715
+12	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	9	obj	_	Exponence[Number]=Inherent|Exponence[Person]=Inherent|SpaceAfter=No|WordAlignmentBegin=118715|WordAlignmentEnd=118806
+13	.	.	PUNCT	_	_	4	punct	_	WordAlignmentBegin=118806|WordAlignmentEnd=118806
+
+# sent_id = ParisStories_2022_2_générationsXY__79
+# speaker = L1
+# text = ouais.
+1	ouais	ouais	INTJ	_	_	0	root	_	Backchannel=ParisStories_2022_2_générationsXY__78::3|SpaceAfter=No|WordAlignmentBegin=119732|WordAlignmentEnd=120212
+2	.	.	PUNCT	_	_	1	punct	_	WordAlignmentBegin=120212|WordAlignmentEnd=120212
+
