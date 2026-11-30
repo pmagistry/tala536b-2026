@@ -28,7 +28,7 @@ def lower_and_filter_names(txt: str) -> str:
     return txt
 
 
-def load_data(corpus_file="./corpus-classif.json", target="catégorie") -> dict:
+def load_data(corpus_file="../corpus-classif.json", target="catégorie") -> dict:
     """ 
     Chargement du corpus
     Retourne le corpus, les classes et un dict associant les classes à leur code.
@@ -41,9 +41,9 @@ def load_data(corpus_file="./corpus-classif.json", target="catégorie") -> dict:
     return corpus, classes, code_classes
 
 
-def create_textvectorizer(corpus, vocab_size=1000):
+def create_textvectorizer(corpus, vocab_size=1000, seq_length=30):
     tv = layers.TextVectorization(
-        output_sequence_length=30,
+        output_sequence_length=seq_length,
         max_tokens=vocab_size,
         standardize=None,  # si c'est fait en amont
         split="whitespace",
@@ -81,8 +81,8 @@ def create_model_seq(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dro
     voc_size = len(vocab)
     model = keras.Sequential([
         keras.layers.Input(shape=(nb_input,)),
-        keras.layers.Embedding(voc_size, emb_size),
-        keras.layers.GlobalMaxPooling1D(),
+        keras.layers.Embedding(voc_size, emb_size, mask_zero=True),
+        keras.layers.Bidirectional(keras.layers.LSTM(emb_size // 2)),
         keras.layers.Dropout(dropout),
         keras.layers.Dense(nb_classes, use_bias=False, activation='softmax')
     ])
@@ -105,8 +105,9 @@ def create_model_func(nb_input, vocab: list[str], emb_size=200, nb_classes=6, dr
     inputs = keras.layers.Input(shape=(nb_input,))
     emb = keras.layers.Embedding(voc_size, 
                                emb_size,
+                               mask_zero=True,
                               )(inputs)
-    pool = keras.layers.GlobalAveragePooling1D()(emb)
+    pool = keras.layers.Bidirectional(keras.layers.LSTM(emb_size // 2))(emb)
     pool = keras.layers.Normalization()(pool)
     hidden = keras.layers.Dense(emb_size, 
                                 use_bias=False, activation="relu")(pool)
@@ -285,3 +286,52 @@ def scheduler(epoch, lr):
 
      #callbacks=[keras.callbacks.LearningRateScheduler(scheduler)]
 
+
+# ===== 词性标注 UD : mode transducteur =====
+
+def load_conllu(path):
+    """ 每个句子 = [(forme, upos, xpos), ...] """
+    sents, sent = [], []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if not line.strip():
+                if sent:
+                    sents.append(sent)
+                    sent = []
+            elif not line.startswith("#"):
+                cols = line.split("\t")
+                if "-" in cols[0] or "." in cols[0]:   # 跳过 "1-2 du" 这类缩合词和空节点
+                    continue
+                sent.append((cols[1].replace(" ", "_"), cols[3], cols[4]))
+    if sent:
+        sents.append(sent)
+    return sents
+
+
+def encode_ud(sents, tv, enc_upos, enc_xpos, seq_len):
+    """ X 和两个 Y 都是 (nb_phrases, seq_len)，逐词对齐，0 = padding """
+    X = keras.ops.convert_to_numpy(tv([" ".join(w for w, _, _ in s) for s in sents]))
+    Y_upos = np.zeros((len(sents), seq_len), dtype="int64")
+    Y_xpos = np.zeros((len(sents), seq_len), dtype="int64")
+    for i, s in enumerate(sents):
+        for j, (_, up, xp) in enumerate(s[:seq_len]):
+            Y_upos[i, j] = enc_upos[up]
+            Y_xpos[i, j] = enc_xpos[xp]
+    return X, Y_upos, Y_xpos
+
+
+def create_model_tagger(seq_len, vocab, nb_upos, nb_xpos, emb_size=100, rnn_size=100, dropout=0.3, optim="adam"):
+    """ return_sequences=True : 每个词一个输出 -> transducteur """
+    inputs = keras.layers.Input(shape=(seq_len,))
+    emb = keras.layers.Embedding(len(vocab), emb_size, mask_zero=True)(inputs)
+    hidden = keras.layers.Bidirectional(keras.layers.LSTM(rnn_size, return_sequences=True))(emb)
+    hidden = keras.layers.Dropout(dropout)(hidden)
+    out_upos = keras.layers.Dense(nb_upos, activation="softmax", name="upos")(hidden)
+    out_xpos = keras.layers.Dense(nb_xpos, activation="softmax", name="xpos")(hidden)
+    model = keras.Model(inputs=inputs, outputs=[out_upos, out_xpos])
+    model.compile(optimizer=optim,
+                  loss={"upos": "sparse_categorical_crossentropy", "xpos": "sparse_categorical_crossentropy"},
+                  metrics={"upos": ["accuracy"], "xpos": ["accuracy"]})
+    model.summary()
+    return model

@@ -24,6 +24,15 @@ def imports():
 
 
 @app.cell
+def _():
+    import sys
+    print(sys.executable)
+    import tensorflow as tf
+    print(tf.__version__)
+    return
+
+
+@app.cell
 def _(u):
     corpus, labels, encodeur = u.load_data()
     tv = u.create_textvectorizer(corpus, 5000)
