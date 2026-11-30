@@ -1,0 +1,584 @@
+# sent_id = 1
+# text = 者 還 着 呾 ？
+# text_zh = 這 還 用 說 ？
+# translit = zia2 han1 dioh4 dan3
+1	者	者	DET	_	_	3	subj	_	Translit=zia2|Word=者
+2	還	還	ADV	_	_	3	mod	_	Translit=han1|Word=還
+3	着	着	AUX	_	_	0	root	_	Translit=dioh4|Word=着
+4	呾	呾	VERB	_	_	3	comp:aux	_	Translit=dan3|Word=呾
+5	？	？	PUNCT	_	_	3	punct	_	Translit=?|Word=？
+
+# sent_id = 2
+# text = 件 事 會 順 利 𣍐 ？
+# text_zh = 事 情 順 利 了 嗎 ？
+# translit = gian6 se7 oi6 sung7 li6 bhoi6
+1	件	件	NOUN	_	_	2	clf	_	Translit=gian6|Word=件
+2	事	事	NOUN	_	_	3	subj	_	Translit=se7|Word=事
+3	會	會	AUX	_	_	0	root	_	Translit=oi6|Word=會
+4	順	順	ADJ	_	_	3	comp:aux	_	Translit=sung7|Word=順利
+5	利	利	ADJ	_	_	4	/m	_	Translit=li6|Word=順利
+6	𣍐	𣍐	PART	_	_	3	discourse:sp	_	Translit=bhoi6|Word=𣍐
+7	？	？	PUNCT	_	_	3	punct	_	Translit=?|Word=？
+
+# sent_id = 3
+# text = 伊 個 X X 好 狹 小 。
+# text_zh = 他 的 度 量 很 狹 小 。
+# translit = i1 gai7 dou6 deng5 hoh4 oih8 soi3
+1	伊	伊	PRON	_	_	2	comp:obj	_	Translit=i1|Word=伊
+2	個	個	PART	_	_	3	mod	_	Translit=gai7|Word=個
+3	dou6	dou6	NOUN	_	_	6	subj	_	Translit=dou6|Word=dou6deng5
+4	deng5	deng5	NOUN	_	_	3	/m	_	Translit=deng5|Word=dou6deng5
+5	好	好	ADV	_	_	6	mod	_	Translit=hoh4|Word=好
+6	狹	狹	ADJ	_	_	0	root	_	Translit=oih8|Word=狹小
+7	小	小	ADJ	_	_	6	/m	_	Translit=soi3|Word=狹小
+8	。	。	PUNCT	_	_	6	punct	_	Translit=.|Word=。
+
+# sent_id = 5
+# text = X X X X X 。
+# text_zh = 這 陣 子 真 倒 楣 。
+# translit = zê2 zam3 gian2 guê2 suê1
+1	zê2	zê2	DET	_	_	2	det	_	Translit=zê2|Word=zê2
+2	zam3	zam3	NOUN	_	_	5	subj	_	Translit=zam3|Word=zam3gian2
+3	gian2	gian2	NOUN	_	_	2	/m	_	Translit=gian2|Word=zam3gian2
+4	guê2	guê2	ADV	_	_	5	mod	_	Translit=guê2|Word=guê2
+5	suê1	suê1	ADJ	_	_	0	root	_	Translit=suê1|Word=suê1
+6	。	。	PUNCT	_	_	5	punct	_	Translit=.|Word=。
+
+# sent_id = 6
+# text = * 媽 X 想 着 汝 就 X X 着 汝 。
+# text_zh = 你 媽 媽 正 想 到 你 而 提 起 你 。
+# translit = nia2 ma5 ziam3 sion6 dioh4 le3 zu6 ti5 pu5 dioh4 le3
+1	nia2	nia2	PRON	_	_	2	mod	_	Translit=nia2|Word=nia2
+2	媽	媽	NOUN	_	_	4	subj	_	Translit=ma5|Word=媽
+3	ziam3	ziam3	ADV	_	_	4	mod	_	Translit=ziam3|Word=ziam3
+4	想	想	VERB	_	_	0	root	_	Translit=sion6|Word=想
+5	着	着	VERB	_	_	4	comp:res	_	Translit=dioh4|Word=着
+6	汝	汝	PRON	_	_	5	comp:obj	_	Translit=le3|Word=汝
+7	就	就	ADV	_	_	8	mod	_	Translit=zu6|Word=就
+8	ti5	ti5	VERB	_	_	_	_	_	Translit=ti5|Word=ti5
+9	pu5	pu5	VERB	_	_	8	comp:dir	_	Translit=pu5|Word=pu5
+10	着	着	VERB	_	_	8	comp:res	_	Translit=dioh4|Word=着
+11	汝	汝	PRON	_	_	10	comp:obj	_	Translit=le3|Word=汝
+12	。	。	PUNCT	_	_	4	punct	_	Translit=.|Word=。
+
+# sent_id = 7
+# text = 只 下 X 事 就 厄 物 了 。
+# text_zh = 這 下 子 事 情 難 處 理 了 。
+# translit = zi2 e7 gian3 se7 zu6 oh8 muêh8 lao3
+1	只	只	DET	_	_	2	/m	_	Translit=zi2|Word=只下
+2	下	下	NOUN	_	_	7	mod	_	Translit=e7|Word=只下
+3	gian3	gian3	NOUN	_	_	4	clf	_	Translit=gian3|Word=gian3
+4	事	事	NOUN	_	_	7	subj	_	Translit=se7|Word=事
+5	就	就	ADV	_	_	7	mod	_	Translit=zu6|Word=就
+6	厄	厄	ADV	_	_	7	mod	_	Translit=oh8|Word=厄
+7	物	物	VERB	_	_	0	root	_	Translit=muêh8|Word=物
+8	lao3	lao3	PART	_	_	7	discourse	_	Translit=lao3|Word=lao3
+9	。	。	PUNCT	_	_	7	punct	_	Translit=.|Word=。
+
+# sent_id = 8
+# text = 伊 又 在 覓 話 。
+# text_zh = 他 又 在 找 碴 了 。
+# translit = i1 iu6 do6 cuê3 uê7
+1	伊	伊	PRON	_	_	3	subj	_	Translit=i1|Word=伊
+2	又	又	ADV	_	_	3	mod	_	Translit=iu6|Word=又
+3	在	在	AUX	_	_	0	root	_	Translit=do6|Word=在
+4	覓	覓	VERB	_	_	3	comp:aux	_	Translit=cuê3|Word=覓
+5	話	話	NOUN	_	_	4	comp:obj	_	Translit=uê7|Word=話
+6	。	。	PUNCT	_	_	3	punct	_	Translit=.|Word=。
+
+# sent_id = 10
+# text = 句 話 傳 來 傳 去 。
+# text_zh = 一 句 話 傳 來 傳 去 。
+# translit = gu3 uê7 tuang5 lai5 tuang5 ke3
+1	句	句	NOUN	_	_	2	clf	_	Translit=gu3|Word=句
+2	話	話	NOUN	_	_	3	subj	_	Translit=uê7|Word=話
+3	傳	傳	VERB	_	_	0	root	_	Translit=tuang5|Word=傳
+4	來	來	VERB	_	_	3	comp:dir	_	Translit=lai5|Word=來
+5	傳	傳	VERB	_	_	3	comp:redup	_	Translit=tuang5|Word=傳
+6	去	去	VERB	_	_	5	comp:dir	_	Translit=ke3|Word=去
+7	。	。	PUNCT	_	_	3	punct	_	Translit=.|Word=。
+
+# sent_id = 11
+# text = 伊 相 輔 別 儂 照 顧 孥 囝 。
+# text_zh = 他 幫 別 人 照 顧 小 孩 。
+# translit = i1 sio1 hu6 bag8 nang7 giao1 nou5 gian2
+1	伊	伊	PRON	_	_	2	subj	_	Translit=i1|Word=伊
+2	相	相	VERB	_	_	0	root	_	Translit=sio1|Word=相輔
+3	輔	輔	VERB	_	_	2	/m	_	Translit=hu6|Word=相輔
+4	別	別	ADJ	_	_	5	mod	_	Translit=bag8|Word=別
+5	儂	儂	NOUN	_	_	2	comp:obj	_	Translit=nang7|Word=儂
+6	照	照	VERB	_	_	2	comp:svc	_	Translit=zio3|Word=照顧
+7	顧	顧	VERB	_	_	6	/m	_	Translit=gu3|Word=照顧
+8	孥	孥	NOUN	_	_	6	comp:obj	_	Translit=nou5|Word=孥囝
+9	囝	囝	NOUN	_	_	8	/m	_	Translit=gian2|Word=孥囝
+10	。	。	PUNCT	_	_	2	punct	_	Translit=.|Word=。
+
+# sent_id = 13
+# text_zh = 我 已 經 輸 到 底 了 。
+# translit = ua2 in2 gêng1 su1 toh6 liao3
+1	我	我	PRON	_	_	4	subj	_	Translit=ua2|Word=我
+2	in2	in2	ADV	_	_	4	mod	_	Translit=in2|Word=in2gêng1
+3	gêng1	gêng1	ADV	_	_	2	/m	_	Translit=gêng1|Word=in2gêng1
+4	su1	su1	VERB	_	_	0	root	_	Translit=su1|Word=su1
+5	toh6	toh6	ADV	_	_	4	mod	_	Translit=toh6|Word=toh6了
+6	了	了	ADV	_	_	5	/m	_	Translit=liao3|Word=toh6了
+7	。	。	PUNCT	_	_	4	punct	_	Translit=.|Word=。
+
+# sent_id = 15
+# text_zh = 這 回 我 豁 出 去 跟 他 拚 了 。
+# translit = zi2 e7 ua2 sên1 si2 nong6 ain3 gah4 i1 bian3 ke3
+1	只	只	DET	_	_	2	det	_	Translit=zi2|Word=只
+2	e7	e7	NOUN	_	_	7	mod	_	Translit=e7|Word=e7
+3	我	我	PRON	_	_	7	subj	_	Translit=ua2|Word=我
+4	sên1	sên1	ADV	_	_	6	mod	_	Translit=sên1|Word=sên1si2
+5	si2	si2	ADV	_	_	4	/m	_	Translit=si2|Word=sên1si2
+6	nong6	nong6	ADV	_	_	7	mod	_	Translit=nong6|Word=nong6
+7	ain3	ain3	AUX	_	_	0	root	_	Translit=ain3|Word=ain3
+8	gah4	gah4	ADP	_	_	10	comp:obl	_	Translit=gah4|Word=gah4
+9	伊	伊	PRON	_	_	8	comp:obj	_	Translit=i1|Word=伊
+10	bian3	bian3	PRON	_	_	7	comp:obl	_	Translit=bian3|Word=bian3
+11	ke3	ke3	PART	_	_	10	discourse:sp	_	Translit=ke3|Word=ke3
+12	。	。	PUNCT	_	_	7	punct	_	Translit=.|Word=。
+
+# sent_id = 18
+# text = 伊 儂 兩 儂 X 好 X 。
+# text_zh = 他 們 兩 個 人 已 經 講 和 了 。
+# translit = i1 nang7 no3 nang5 hag8 ho2 lao3
+1	伊	伊	PRON	_	_	5	subj	_	Translit=i1|Word=伊儂
+2	儂	儂	PRON	_	_	1	/m	_	Translit=nang7|Word=伊儂
+3	兩	兩	NUM	_	_	4	mod	_	Translit=no3|Word=兩
+4	儂	儂	NOUN	_	_	1	conj:appos	_	Translit=nang5|Word=儂
+5	hag8	hag8	VERB	_	_	0	root	_	Translit=hag8|Word=hag8好
+6	好	好	ADJ	_	_	5	/m	_	Translit=ho2|Word=hag8好
+7	了	了	PART	_	_	5	discourse:sp	_	Translit=lao3|Word=了
+8	。	。	PUNCT	_	_	5	punct	_	Translit=.|Word=。
+
+# sent_id = 19
+# text_zh = 小 孩 子 都 比 較 怕 生 。
+# translit = nou5 gian2 nong3 liao3 rêng7 cên1 hung7
+1	孥	孥	NOUN	_	_	5	subj	_	Translit=nou5|Word=孥囝
+2	囝	囝	NOUN	_	_	1	/m	_	Translit=gian2|Word=孥囝
+3	nong3	nong3	ADV	_	_	4	mod	_	Translit=nong3|Word=nong3
+4	liao3	liao3	ADV	_	_	5	mod	_	Translit=liao3|Word=liao3
+5	rêng7	rêng7	VERB	_	_	0	root	_	Translit=rêng7|Word=rêng7cên1hung7
+6	cên1	cên1	VERB	_	_	5	/m	_	Translit=cên1|Word=rêng7cên1hung7
+7	hung7	hung7	VERB	_	_	6	/m	_	Translit=hung7|Word=rêng7cên1hung7
+8	。	。	PUNCT	_	_	5	punct	_	Translit=.|Word=。
+
+# sent_id = 21
+# text = X 事 怎 呢 會 變 X X ？
+# text_zh = 事 情 怎 麼 會 變 成 這 種 情 況 ？
+# translit = gian3 se7 zo3 ni1 oi6 biang3 zo3 zê2
+1	gian3	gian3	NOUN	_	_	2	clf	_	Translit=gian3|Word=gian3
+2	事	事	NOUN	_	_	5	subj	_	Translit=se7|Word=事
+3	怎	怎	ADV	_	_	5	mod	_	Translit=zo3|Word=怎呢
+4	呢	呢	ADV	_	_	3	/m	_	Translit=ni1|Word=怎呢
+5	會	會	VERB	_	_	0	root	_	Translit=oi6|Word=會
+6	變	變	VERB	_	_	5	comp:aux	_	Translit=biang3|Word=變
+7	zo3	zo3	VERB	_	_	6	comp:res	_	Translit=zo3|Word=zo3
+8	zê2	zê2	NOUN	_	_	7	comp:obj	_	Translit=zê2|Word=zê2
+9	？	？	_	_	_	5	punct	_	Translit=?|Word=？
+
+# sent_id = 22
+# text_zh = 這 次 的 機 會 是 碰 巧 。
+# translit = zi2 ce3 gai7 gi1 huê6 gai1 cou3 ka2 ai7 .
+1	只	只	DET	_	_	2	det	_	Translit=zi2|Word=只
+2	ce3	ce3	NOUN	_	_	3	comp:obj	_	Translit=ce3|Word=ce3
+3	個	個	PART	_	_	4	mod	_	Translit=gai7|Word=個
+4	gi1	gi1	NOUN	_	_	6	subj	_	Translit=gi1|Word=gi1huê6
+5	huê6	huê6	NOUN	_	_	4	/m	_	Translit=huê6|Word=gi1huê6
+6	gai1	gai1	AUX	_	_	0	root	_	Translit=gai1|Word=gai1
+7	cou3	cou3	ADJ	_	_	6	comp:pred	_	Translit=cou3|Word=cou3ka2
+8	ka2	ka2	ADJ	_	_	7	/m	_	Translit=ka2|Word=cou3ka2
+9	ai7	ai7	PART	_	_	6	discourse:sp	_	Translit=ai7|Word=ai7
+10	。	。	PUNCT	_	_	6	punct	_	Translit=.|Word=。
+
+# sent_id = 23
+# text = 物 件 到 嘴 邊 X 咖 落 去 。 意 思 是 煮 熟 個 鴨 X 飛 去 。
+# text_zh = 東 西 到 嘴 邊 了 才 掉 下 去 。 意 同 「 煮 熟 的 鴨 子 飛 了 。 」
+# translit = muêh8 gian6 gao2 cui3 bin1 kêh1 ga1 laoh8 ke3. i3 se3 si3 ze2 sêg8 gai7 ah4 kêh1 buê1 ke3.
+1	物	物	NOUN	_	_	3	subj	_	Translit=muêh8|Word=物件
+2	件	件	NOUN	_	_	1	/m	_	Translit=gian6|Word=物件
+3	到	到	VERB	_	_	_	_	_	Translit=gao2|Word=到
+4	嘴	嘴	NOUN	_	_	3	comp:obj	_	Translit=cui3|Word=嘴邊
+5	邊	邊	NOUN	_	_	4	/m	_	Translit=bin1|Word=嘴邊
+6	kêh1	kêh1	ADV	_	_	7	mod	_	Translit=kêh1|Word=kêh1
+7	咖	咖	VERB	_	_	_	_	_	Translit=ga1|Word=咖落
+8	落	落	VERB	_	_	7	/m	_	Translit=laoh8|Word=咖落
+9	去	去	VERB	_	_	8	comp:dir	_	Translit=ke3|Word=去
+10	。	。	PUNCT	_	_	3	punct	_	Translit=.|Word=。
+11	意	意	NOUN	_	_	13	subj	_	Translit=i3|Word=意思
+12	思	思	NOUN	_	_	11	/m	_	Translit=se3|Word=意思
+13	是	是	VERB	_	_	7	parataxis	_	Translit=si3|Word=是
+14	煮	煮	VERB	_	_	16	comp:obj	_	Translit=ze2|Word=煮熟
+15	熟	熟	ADJ	_	_	14	/m	_	Translit=sêg8|Word=煮熟
+16	個	個	PART	_	_	17	mod	_	Translit=gai7|Word=個
+17	鴨	鴨	NOUN	_	_	19	subj	_	Translit=ah4|Word=鴨
+18	kêh1	kêh1	ADV	_	_	19	mod	_	Translit=kêh1|Word=kêh1
+19	飛	飛	VERB	_	_	13	comp:pred	_	Translit=buê1|Word=飛
+20	去	去	VERB	_	_	19	comp:dir	_	Translit=ke3|Word=去
+21	。	。	PUNCT	_	_	13	punct	_	Translit=.|Word=。
+
+# sent_id = 24
+# text = 工 課 着 在 底 塊 只 X 好 ？
+# text_zh = 工 作 要 從 哪 裡 著 手 才 好 ？
+# translit = kang1 kuê3 dioh4 do6 di7 go3 zoh4 ki2 ho2?
+1	工	工	NOUN	_	_	3	subj	_	Translit=kang1|Word=工課
+2	課	課	NOUN	_	_	1	/m	_	Translit=kuê3|Word=工課
+3	着	着	AUX	_	_	0	root	_	Translit=dioh4|Word=着
+4	在	在	VERB	_	_	_	_	_	Translit=do6|Word=在
+5	底	底	PRON	_	_	6	/m	_	Translit=di7|Word=底塊
+6	塊	塊	NOUN	_	_	4	comp:aux	_	Translit=go3|Word=底塊
+7	只	只	VERB	_	_	3	comp:obl	_	Translit=zoh4|Word=只
+8	ki2	ki2	VERB	_	_	7	comp:dir	_	Translit=ki2|Word=ki2
+9	好	好	ADJ	_	_	7	discourse:sp	_	Translit=ho2|Word=好
+10	？	？	PUNCT	_	_	3	punct	_	Translit=?|Word=？
+
+# sent_id = 25
+# text = 伊 還 未 呾 好 ， 勿 X 。
+# text_zh = 他 還 沒 有 說 完 ， 不 要 搶 話 。
+# translit = i1 han2 bhue7 dan2 ho2, mai3 diam3
+1	伊	伊	_	_	_	_	_	_	Translit=i1|Word=伊
+2	還	還	_	_	_	_	_	_	Translit=han2|Word=還
+3	未	未	_	_	_	_	_	_	Translit=bhue7|Word=未
+4	dan2	dan2	_	_	_	_	_	_	Translit=dan2|Word=dan2
+5	ho2	ho2	_	_	_	_	_	_	Translit=ho2|Word=ho2
+6	，	，	PUNCT	_	_	_	_	_	Translit=,|Word=，
+7	mai3	mai3	_	_	_	_	_	_	Translit=mai3|Word=mai3
+8	diam3	diam3	_	_	_	_	_	_	Translit=diam3|Word=diam3
+9	。	。	PUNCT	_	_	_	_	_	Translit=.|Word=。
+
+# sent_id = 26
+# text_zh = 你 這 麼 做 有 點 划 不 來 。
+# translit = le2 ziên1 zoh4 u3 dih4 gian2 bho5 hua5 .
+1	汝	汝	PRON	_	_	3	subj	_	Translit=le2|Word=汝
+2	ziên1	ziên1	NOUN	_	_	3	mod	_	Translit=ziên1|Word=ziên1
+3	zoh4	zoh4	VERB	_	_	4	subj	_	Translit=zoh4|Word=zoh4
+4	u3	u3	VERB	_	_	8	mod	_	Translit=u3|Word=u3dih4gian2
+5	dih4	dih4	ADV	_	_	4	/m	_	Translit=dih4|Word=u3dih4gian2
+6	gian2	gian2	ADV	_	_	5	/m	_	Translit=gian2|Word=u3dih4gian2
+7	無	無	ADV	_	_	8	mod	_	Translit=bho5|Word=無
+8	hua5	hua5	VERB	_	_	0	root	_	Translit=hua5|Word=hua5
+9	。	。	PUNCT	_	_	8	punct	_	Translit=.|Word=。
+
+# sent_id = 28
+# text_zh = 感 情 的 事 是 勉 強 不 來 的 。
+# translit = gam2 ceng5 gai1 se7 gai1 bho5 biang3 miang2 kiang3 ai7.
+1	gam2	gam2	NOUN	_	_	3	comp:obj	_	Translit=gam2|Word=gam2ceng5
+2	ceng5	ceng5	NOUN	_	_	1	/m	_	Translit=ceng5|Word=gam2ceng5
+3	gai1	gai1	PART	_	_	4	mod	_	Translit=gai1|Word=gai1
+4	事	事	NOUN	_	_	5	subj	_	Translit=se7|Word=事
+5	gai1	gai1	AUX	_	_	0	root	_	Translit=gai1|Word=gai1
+6	無	無	ADV	_	_	7	mod	_	Translit=bho5|Word=無
+7	biang3	biang3	NOUN	_	_	8	mod	_	Translit=biang3|Word=biang3
+8	miang2	miang2	ADV	_	_	_	_	_	Translit=miang2|Word=miang2kiang3
+9	kiang3	kiang3	NOUN	_	_	8	/m	_	Translit=kiang3|Word=miang2kiang3
+10	ai7	ai7	PART	_	_	5	comp:pred	_	Translit=ai7|Word=ai7
+11	。	。	PUNCT	_	_	5	punct	_	Translit=.|Word=。
+
+# sent_id = 31
+# text = 伊 在 底 畔 , 汝 叫 伊 X 。
+# text_zh = 他 在 裡 面 ， 你 喊 他 一 聲 。
+# translit = i1 do6 doin2 bain7, le2 gio3 i1 ê7
+1	伊	伊	PRON	_	_	2	subj	_	Translit=i1|Word=伊
+2	在	在	VERB	_	_	0	root	_	Translit=do6|Word=在畔
+3	底	底	NOUN	_	_	2	comp:obj	_	Translit=doin2|Word=底
+4	畔	畔	NOUN	_	_	2	/m	_	Translit=bain7|Word=在畔
+5	，	，	PUNCT	_	_	2	punct	_	Translit=,|Word=，
+6	汝	汝	PRON	_	_	7	subj	_	Translit=le2|Word=汝
+7	叫	叫	VERB	_	_	2	parataxis	_	Translit=gio3|Word=叫
+8	伊	伊	PRON	_	_	7	comp:obj	_	Translit=i1|Word=伊
+9	ê7	ê7	ADV	_	_	7	comp:obj	_	Translit=ê7|Word=ê7
+10	。	。	PUNCT	_	_	2	punct	_	Translit=.|Word=。
+
+# sent_id = 32
+# text = 孬 意 思 ， 唔 X 心 撞 着 汝 。
+# text_zh = 真 抱 歉 ， 不 小 心 撞 到 你 。
+# translit = mo3 i3 se3, m6 siao2 sim2 zuang6 dioh4 le2.
+1	孬	孬	ADJ	_	_	2	mod	_	Translit=mo3|Word=孬
+2	意	意	NOUN	_	_	0	root	_	Translit=i3|Word=意思
+3	思	思	NOUN	_	_	2	/m	_	Translit=se3|Word=意思
+4	，	，	PUNCT	_	_	2	punct	_	Translit=,|Word=，
+5	唔	唔	ADV	_	_	6	mod	_	Translit=m6|Word=唔
+6	siao2	siao2	ADJ	_	_	8	mod	_	Translit=siao2|Word=siao2sim2
+7	sim2	sim2	NOUN	_	_	6	/m	_	Translit=sim2|Word=siao2sim2
+8	撞	撞	VERB	_	_	2	parataxis	_	Translit=zuang6|Word=撞
+9	着	着	ADP	_	_	8	aspect	_	Translit=dioh4|Word=着
+10	汝	汝	PRON	_	_	8	comp:obj	_	Translit=le2|Word=汝
+11	。	。	PUNCT	_	_	8	punct	_	Translit=.|Word=。
+
+# sent_id = 33
+# text = 汝 只 句 話 ， 佮 無 呾 平 樣 。
+# text_zh = 你 這 句 廢 話 ， 講 了 等 於 沒 講 。
+# translit = le2 zi2 gu3 uê7, gah4 bho5 dan2 bên7 ion7.
+1	汝	汝	PRON	_	_	4	mod	_	Translit=le2|Word=汝
+2	只	只	DET	_	_	3	det	_	Translit=zi2|Word=只
+3	句	句	NOUN	_	_	4	clf	_	Translit=gu3|Word=句
+4	話	話	NOUN	_	_	9	subj	_	Translit=uê7|Word=話
+5	，	，	PUNCT	_	_	4	punct	_	Translit=,|Word=，
+6	佮	佮	CCONJ	_	_	8	cc	_	Translit=gah4|Word=佮
+7	無	無	ADV	_	_	8	mod	_	Translit=bho5|Word=無
+8	呾	呾	VERB	_	_	4	conj	_	Translit=dan2|Word=呾
+9	平	平	NOUN	_	_	10	/m	_	Translit=bên7|Word=平樣
+10	樣	樣	NOUN	_	_	_	_	_	Translit=ion7|Word=平樣
+11	。	。	PUNCT	_	_	8	punct	_	Translit=.|Word=。
+
+# sent_id = 34
+# text = 後 生 仔 ， 汝 着 知 聼 老 儂 個 話 。
+# text_zh = 年 輕 人 ， 你 得 聽 聽 老 人 家 的 忠 告 。
+# translit = hao7 sên1 gian2, le2 dioh4 zai7 tian7 lao6 nang5 gai7 uê7
+1	後	後	ADJ	_	_	3	mod	_	Translit=hao7|Word=後生
+2	生	生	ADJ	_	_	1	/m	_	Translit=sên1|Word=後生
+3	仔	仔	NOUN	_	_	5	vocative	_	Translit=gian2|Word=仔
+4	，	，	_	_	_	3	punct	_	Translit=,|Word=，
+5	汝	汝	PRON	_	_	6	subj	_	Translit=le2|Word=汝
+6	着	着	AUX	_	_	0	root	_	Translit=dioh4|Word=着
+7	知	知	VERB	_	_	6	comp:obj	_	Translit=zai7|Word=知
+8	聼	聼	VERB	_	_	7	comp:obj	_	Translit=tian7|Word=聼
+9	老	老	NOUN	_	_	11	comp:obj	_	Translit=lao6|Word=老儂
+10	儂	儂	NOUN	_	_	9	/m	_	Translit=nang5|Word=老儂
+11	個	個	PART	_	_	12	mod	_	Translit=gai7|Word=個
+12	話	話	NOUN	_	_	8	comp:obj	_	Translit=uê7|Word=話
+13	。	。	PUNCT	_	_	6	punct	_	Translit=.|Word=。
+
+# sent_id = 35
+# text = 伊 儂 兩 儂 X X 上 喜 歡 相 罵 。
+# text_zh = 他 們 兩 個 人 平 常 最 喜 歡 鬥 嘴 。
+# translit = i1 nang7 no3 nang5 pêng5 si5 siang6 hi2 hua1 sio1 mên7
+1	伊	伊	PRON	_	_	8	subj	_	Translit=i1|Word=伊儂
+2	儂	儂	PART	_	_	1	/m	_	Translit=nang7|Word=伊儂
+3	兩	兩	NUM	_	_	4	mod	_	Translit=no3|Word=兩
+4	儂	儂	NOUN	_	_	1	conj:appos	_	Translit=nang5|Word=儂
+5	pêng5	pêng5	ADV	_	_	8	mod	_	Translit=pêng5|Word=pêng5si5
+6	si5	si5	NOUN	_	_	5	/m	_	Translit=si5|Word=pêng5si5
+7	上	上	ADV	_	_	8	/m	_	Translit=siang6|Word=上喜歡
+8	喜	喜	VERB	_	_	0	root	_	Translit=hi2|Word=上喜歡
+9	歡	歡	VERB	_	_	8	/m	_	Translit=hua1|Word=上喜歡
+10	相	相	VERB	_	_	8	comp:obj	_	Translit=sio1|Word=相罵
+11	罵	罵	NOUN	_	_	10	/m	_	Translit=mên7|Word=相罵
+12	。	。	PUNCT	_	_	8	punct	_	Translit=.|Word=。
+
+# sent_id = 37
+# text = 汝 呾 到 唔 清 唔 楚 ， 我 攏 聽 唔 X ！
+# text_zh = 你 講 得 不 清 不 楚 ， 我 都 聽 不 懂 ！
+# translit = le2 dan2 gao3 m6 cêng1 m6 co2, ua2 nong6 tian1 m6 dong2!
+1	汝	汝	PRON	_	_	2	subj	_	Translit=le2|Word=汝
+2	呾	呾	VERB	_	_	0	root	_	Translit=dan2|Word=呾
+3	到	到	PART	_	_	2	mod	_	Translit=gao3|Word=到
+4	唔	唔	ADV	_	_	3	comp:obj	_	Translit=m6|Word=唔清唔楚
+5	清	清	ADJ	_	_	4	/m	_	Translit=cêng1|Word=唔清唔楚
+6	唔	唔	ADV	_	_	5	/m	_	Translit=m6|Word=唔清唔楚
+7	楚	楚	ADJ	_	_	6	/m	_	Translit=co2|Word=唔清唔楚
+8	,	,	PUNCT	_	_	2	punct	_	Translit=,|Word=,
+9	我	我	PRON	_	_	11	subj	_	Translit=ua2|Word=我
+10	攏	攏	ADV	_	_	11	mod	_	Translit=nong6|Word=攏
+11	聽	聽	VERB	_	_	2	parataxis	_	Translit=tian1|Word=聽
+12	唔	唔	ADV	_	_	13	mod	_	Translit=m6|Word=唔
+13	dong2	dong2	VERB	_	_	11	comp:res	_	Translit=dong2|Word=dong2
+14	！	！	PUNCT	_	_	11	punct	_	Translit=！|Word=！
+
+# sent_id = 38
+# text_zh = 說 他 一 句 ， 就 這 樣 沒 完 沒 了 了 。
+# translit = ziam6 dan2 i7 gu3, zu6 go3 hêng5 zên1 bho5 hiah4.
+1	ziam6	ziam6	ADV	_	_	2	mod	_	Translit=ziam6|Word=ziam6
+2	呾	呾	VERB	_	_	_	_	_	Translit=dan2|Word=呾
+3	i7	i7	PRON	_	_	2	comp:obj	_	Translit=i7|Word=i7
+4	句	句	NOUN	_	_	2	comp:obj	_	Translit=gu3|Word=句
+5	,	,	PUNCT	_	_	11	punct	_	Translit=,|Word=,
+6	就	就	SCONJ	_	_	2	mod	_	Translit=zu6|Word=就
+7	go3	go3	NOUN	_	_	8	clf	_	Translit=go3|Word=go3
+8	hêng5	hêng5	NOUN	_	_	11	subj	_	Translit=hêng5|Word=hêng5
+9	zên1	zên1	NOUN	_	_	8	conj:appos	_	Translit=zên1|Word=zên1
+10	bho5	bho5	ADJ	_	_	11	mod	_	Translit=bho5|Word=bho5
+11	hiah4	hiah4	VERB	_	_	2	parataxis	_	Translit=hiah4|Word=hiah4
+12	。	。	PUNCT	_	_	11	punct	_	Translit=.|Word=。
+
+# sent_id = 39
+# text = 只 X 事 汝 去 X X 伊 儂 X 。
+# text_zh = 這 件 事 情 你 去 安 撫 他 們 一 下 。
+# translit = zi2 gian3 se7 le2 ke3 go2 lo5 i1 nang5 ê7.
+1	只	只	DET	_	_	2	det	_	Translit=zi2|Word=只
+2	gian3	gian3	NOUN	_	_	3	clf	_	Translit=gian3|Word=gian3
+3	事	事	NOUN	_	_	5	mod	_	Translit=se7|Word=事
+4	汝	汝	PRON	_	_	5	subj	_	Translit=le2|Word=汝
+5	去	去	VERB	_	_	0	root	_	Translit=ke3|Word=去
+6	go2	go2	VERB	_	_	5	compound:svc	_	Translit=go2|Word=go2lo5
+7	lo5	lo5	VERB	_	_	6	/m	_	Translit=lo5|Word=go2lo5
+8	伊	伊	PRON	_	_	_	_	_	Translit=i1|Word=伊儂
+9	儂	儂	PART	_	_	8	/m	_	Translit=nang5|Word=伊儂
+10	ê7	ê7	ADV	_	_	6	mod	_	Translit=ê7|Word=ê7
+11	。	。	PUNCT	_	_	5	punct	_	Translit=.|Word=。
+
+# sent_id = 41
+# text_zh = 這 件 事 情 我 們 上 次 已 經 說 過 了 ！
+# translit = zi2 gian3 se7 nang2 zion7 ce3 dan2 guê3 lao3.
+1	只	只	DET	_	_	2	det	_	Translit=zi2|Word=只
+2	gian3	gian3	NOUN	_	_	3	clf	_	Translit=gian3|Word=gian3
+3	事	事	NOUN	_	_	7	comp:obj	_	Translit=se7|Word=事
+4	nang2	nang2	PRON	_	_	7	subj	_	Translit=nang2|Word=nang2
+5	zion7	zion7	NOUN	_	_	6	mod	_	Translit=zion7|Word=zion7
+6	ce3	ce3	NOUN	_	_	_	_	_	Translit=ce3|Word=ce3
+7	呾	呾	VERB	_	_	0	root	_	Translit=dan2|Word=呾
+8	guê3	guê3	PART	_	_	7	aspect	_	Translit=guê|Word=guê3
+9	lao3	lao3	PART	_	_	7	discourse	_	Translit=lao3|Word=lao3
+10	。	。	PUNCT	_	_	7	punct	_	Translit=.|Word=。
+
+# sent_id = 44
+# text = 伊 儂 搬 厝 後 , 阮 就 X X 去 X 。
+# text_zh = 他 們 搬 家 之 後 ， 我 們 就 比 較 少 去 拜 訪 。
+# translit = i1 nang7 buan1 cu3 ao6, uang2 zu6 liao2 zio2 ke3 zo6.
+1	伊	伊	PRON	_	_	3	subj	_	Translit=i1|Word=伊儂
+2	儂	儂	PART	_	_	1	/m	_	Translit=nang7|Word=伊儂
+3	搬	搬	VERB	_	_	5	comp:obj	_	Translit=buan1|Word=搬
+4	厝	厝	NOUN	_	_	3	comp:obj	_	Translit=cu3|Word=厝
+5	後	後	ADP	_	_	11	comp:obl	_	Translit=ao6|Word=後
+6	，	，	PUNCT	_	_	3	_	_	Translit=,|Word=，
+7	阮	阮	PRON	_	_	11	subj	_	Translit=uang2|Word=阮
+8	就	就	SCONJ	_	_	11	mod	_	Translit=zu6|Word=就
+9	liao2	liao2	ADV	_	_	10	mod	_	Translit=liao2|Word=liao2
+10	zio2	zio2	ADV	_	_	11	mod	_	Translit=zio2|Word=zio2
+11	去	去	VERB	_	_	0	root	_	Translit=ke3|Word=去
+12	zo6	zo6	VERB	_	_	11	compound:svc	_	Translit=zo6|Word=zo6
+13	。	。	PUNCT	_	_	11	punct	_	Translit=.|Word=。
+
+# sent_id = 45
+# text = 做 儂 着 會 知 進 退 ，X 𣍐 X X X 。
+# text_zh = 做 儂 要 知 進 退 ， 才 不 會 太 吃 虧 。
+# translit = zoh4 nang5 dioh4 oi6 zai1 zêng3 to3, zian2 bhoi6 ka4 ngiag4 kui1 .
+1	做	做	VERB	_	_	3	subj	_	Translit=zoh4|Word=做
+2	儂	儂	NOUN	_	_	1	comp:obj	_	Translit=nang5|Word=儂
+3	着	着	AUX	_	_	0	root	_	Translit=dioh4|Word=着
+4	會	會	VERB	_	_	3	comp:aux	_	Translit=oi6|Word=會
+5	知	知	VERB	_	_	4	comp:aux	_	Translit=zai1|Word=知
+6	進	進	VERB	_	_	5	comp:obj	_	Translit=zêng3|Word=進退
+7	退	退	VERB	_	_	6	/m	_	Translit=to3|Word=進退
+8	，	，	PUNCT	_	_	_	_	_	Translit=,|Word=，
+9	zian2	zian2	SCONJ	_	_	10	cc	_	Translit=zian2|Word=zian2
+10	𣍐	𣍐	VERB	_	_	3	conj	_	Translit=bhoi6|Word=𣍐
+11	ka4	ka4	ADV	_	_	12	mod	_	Translit=ka4|Word=ka4
+12	ngiag4	ngiag4	VERB	_	_	10	comp:aux	_	Translit=ngiag4|Word=ngiag4kui1
+13	kui1	kui1	NOUN	_	_	12	/m	_	Translit=kui1|Word=ngiag4kui1
+14	。	。	PUNCT	_	_	3	punct	_	Translit=_|Word=。
+
+# sent_id = 46
+# text = 到 時 X 睇 呾 怎 呢 物 。
+# text_zh = 到 時 看 情 形 ， 再 來 決 定 要 怎 麼 做 。
+# translit = gao3 si5 zai3 toin2 dan2 zo3 ni5 muêh8.
+1	到	到	VERB	_	_	4	mod	_	Translit=gao3|Word=到時
+2	時	時	NOUN	_	_	1	/m	_	Translit=si5|Word=到時
+3	zai3	zai3	ADV	_	_	4	mod	_	Translit=zai3|Word=zai3
+4	睇	睇	VERB	_	_	0	root	_	Translit=toin2|Word=睇
+5	呾	呾	VERB	_	_	4	comp:obj	_	Translit=dan2|Word=呾
+6	怎	怎	PRON	_	_	8	mod	_	Translit=zo3|Word=怎麼
+7	麼	麼	PRON	_	_	6	/m	_	Translit=ni5|Word=怎麼
+8	做	做	VERB	_	_	5	comp:obj	_	Translit=muêh8|Word=做
+9	。	。	PUNCT	_	_	4	punct	_	Translit=.|Word=。
+
+# sent_id = 47
+# text = 阿 大 兄 X 伊 X X X X X X 呾 我 X 。
+# text_zh = 大 哥 把 他 滿 腹 的 委 屈 講 給 我 聽  。
+# translit = a1 dua1 hian1 tang3 i7 hioh2 doi2 coh4 ui2 kug4 nong6 dan3 ua2 tian1 .
+1	阿	阿	PART	_	_	2	det	_	Translit=a1|Word=阿
+2	大	大	ADJ	_	_	3	/m	_	Translit=dua1|Word=大兄
+3	兄	兄	NOUN	_	_	12	subj	_	Translit=hian1|Word=大兄
+4	tang3	tang3	ADP	_	_	12	comp:obl	_	Translit=tang3|Word=tang3
+5	伊	伊	PRON	_	_	7	mod	_	Translit=i7|Word=伊
+6	hioh2	hioh2	DET	_	_	7	mod	_	Translit=hioh2|Word=hioh2
+7	doi2	doi2	NOUN	_	_	8	comp:obj	_	Translit=doi2|Word=doi2
+8	coh4	coh4	NOUN	_	_	9	clf	_	Translit=coh4|Word=coh4
+9	ui2	ui2	NOUN	_	_	12	subj	_	Translit=ui2|Word=ui2kug4
+10	kug4	kug4	NOUN	_	_	9	/m	_	Translit=kug4|Word=ui2kug4
+11	nong6	nong6	ADV	_	_	12	mod	_	Translit=nong6|Word=nong6
+12	呾	呾	VERB	_	_	0	root	_	Translit=dan3|Word=呾
+13	我	我	PRON	_	_	12	comp:obj	_	Translit=ua2|Word=我
+14	聽	聽	VERB	_	_	12	comp:res	_	Translit=tian1|Word=聽
+15	。	。	PUNCT	_	_	12	punct	_	Translit=.|Word=。
+
+# sent_id = 49
+# text = 汝 是 真 唔 知 ， 還 是 假 唔 知？
+# text_zh = 你 是 真 不 知 道 ， 還 是 假 不 知 道 ？
+# translit = le3 si6 zêng1 m6 zai1, han1 si6 gê2 m6 zai1 ?
+1	汝	汝	PRON	_	_	2	subj	_	Translit=le3|Word=汝
+2	是	是	AUX	_	_	0	root	_	Translit=si6|Word=是
+3	真	真	ADV	_	_	5	mod	_	Translit=zêng1|Word=真
+4	唔	唔	ADV	_	_	5	mod	_	Translit=m6|Word=唔
+5	知	知	VERB	_	_	2	comp:pred	_	Translit=zai1|Word=知
+6	,	,	PUNCT	_	_	2	punct	_	Translit=,|Word=,
+7	還	還	CCONJ	_	_	8	cc	_	Translit=han1|Word=還
+8	是	是	AUX	_	_	2	conj:coord	_	Translit=si6|Word=是
+9	假	假	ADV	_	_	11	mod	_	Translit=gê2|Word=假
+10	唔	唔	ADV	_	_	11	mod	_	Translit=m6|Word=唔
+11	知	知	VERB	_	_	8	comp:pred	_	Translit=zai1|Word=知
+12	?	?	PUNCT	_	_	8	_	_	Translit=?|Word=?
+
+# sent_id = 50
+# text = 我 還 呾 未 直 ， 汝 X X X X 好 X ？
+# text_zh = 我 還 沒 說 完 ， 你 先 別 插 嘴 好 嗎 ？
+# translit = ua2 han1 dan3 bhuê7 dêg8, le2 cian2 mai3 cah4 cui3 hoh4 mên2?
+1	我	我	PRON	_	_	3	subj	_	Translit=ua2|Word=我
+2	還	還	ADV	_	_	3	mod	_	Translit=han1|Word=還
+3	呾	呾	VERB	_	_	0	root	_	Translit=dan3|Word=呾
+4	未	未	ADV	_	_	5	mod	_	Translit=bhuê7|Word=未
+5	直	直	VERB	_	_	3	comp:res	_	Translit=dêg8|Word=直
+6	,	,	PUNCT	_	_	3	_	_	Translit=,|Word=,
+7	汝	汝	PRON	_	_	9	subj	_	Translit=le2|Word=汝
+8	cian2	cian2	ADJ	_	_	9	mod	_	Translit=cian2|Word=cian2
+9	mai3	mai3	AUX	_	_	3	parataxis	_	Translit=mai3|Word=mai3
+10	cah4	cah4	VERB	_	_	8	comp:aux	_	Translit=cah4|Word=cah4
+11	cui3	cui3	NOUN	_	_	10	comp:obj	_	Translit=cui3|Word=cui3
+12	好	好	ADJ	_	_	9	parataxis	_	Translit=hoh4|Word=好
+13	mên2	mên2	PART	_	_	12	discourse:sp	_	Translit=mên2|Word=mên2
+14	?	?	PUNCT	_	_	9	_	_	Translit=?|Word=?
+
+# sent_id = 51
+# text = 汝 孬 X X X X X 。
+# text_zh = 你 不 要 這 樣 和 長 輩 頂 嘴 。
+# translit = le3 mo3 ziên1 diam2 du3 ziang2 buê3 .
+1	汝	汝	PRON	_	_	2	subj	_	Translit=le3|Word=汝
+2	孬	孬	AUX	_	_	0	root	_	Translit=mo3|Word=孬
+3	ziên1	ziên1	NOUN	_	_	5	mod	_	Translit=ziên1|Word=ziên1
+4	diam2	diam2	ADV	_	_	5	mod	_	Translit=diam2|Word=diam2
+5	du3	du3	VERB	_	_	2	comp:aux	_	Translit=du3|Word=du3
+6	ziang2	ziang2	NOUN	_	_	5	comp:obj	_	Translit=ziang2|Word=ziang2buê3
+7	buê3	buê3	NOUN	_	_	6	/m	_	Translit=buê3|Word=ziang2buê3
+8	。	。	PUNCT	_	_	2	punct	_	Translit=.|Word=。
+
+# sent_id = 54
+# text = 伊 X 福 氣 ，孥 囝 媳 婦 攏 好 X X 。
+# text_zh = 他 很 有 福 氣 ， 兒 子 媳 婦 都 很 孝 順 。
+# translit = i7 ho2 u6 hog4 ki3 , nou5 gian2 sêng1 bu6 nong6 hog4 hao3 sung6 .
+1	伊	伊	PRON	_	_	3	subj	_	Translit=i7|Word=伊
+2	ho2	ho2	ADV	_	_	3	mod	_	Translit=ho2|Word=ho2
+3	有	有	VERB	_	_	0	root	_	Translit=u6|Word=有
+4	福	福	NOUN	_	_	3	comp:obj	_	Translit=hog4|Word=福氣
+5	氣	氣	NOUN	_	_	4	/m	_	Translit=ki3|Word=福氣
+6	，	，	PUNCT	_	_	13	punct	_	Translit=,|Word=，
+7	孥	孥	NOUN	_	_	13	subj	_	Translit=nou5|Word=孥囝
+8	囝	囝	NOUN	_	_	7	/m	_	Translit=gian2|Word=孥囝
+9	媳	媳	NOUN	_	_	7	conj:coord	_	Translit=sêng1|Word=媳婦
+10	婦	婦	NOUN	_	_	9	/m	_	Translit=bu6|Word=媳婦
+11	攏	攏	ADV	_	_	13	mod	_	Translit=nong6|Word=攏
+12	好	好	ADV	_	_	13	mod	_	Translit=hog4|Word=好
+13	hao3	hao3	ADJ	_	_	3	parataxis	_	Translit=hao3|Word=hao3sung6
+14	sung6	sung6	ADJ	_	_	13	/m	_	Translit=sung6|Word=hao3sung6
+15	。	。	PUNCT	_	_	3	punct	_	Translit=.|Word=。
+
+# sent_id = 57
+# text_zh = 說 來 說 去 ， 總 歸 一 句 ， 是 你 錯 了 。
+# translit = dan3 lai5 dan3 ke3 , zong2 gag3 zêg4 gu3 , gai7 le2 m6 dui3 .
+1	呾	呾	VERB	_	_	0	root	_	Translit=dan3|Word=呾
+2	來	來	VERB	_	_	1	comp:dir	_	Translit=lai5|Word=來
+3	呾	呾	VERB	_	_	1	conj:redup	_	Translit=dan3|Word=呾
+4	去	去	VERB	_	_	3	comp:dir	_	Translit=ke3|Word=去
+5	,	,	PUNCT	_	_	6	punct	_	Translit=,|Word=,
+6	zong2	zong2	VERB	_	_	1	parataxis	_	Translit=zong2|Word=zong2gag3
+7	gag3	gag3	VERB	_	_	6	/m	_	Translit=gag3|Word=zong2gag3
+8	一	一	NUM	_	_	9	det	_	Translit=zêg4|Word=一
+9	句	句	NOUN	_	_	7	comp:obj	_	Translit=gu3|Word=句
+10	,	,	PUNCT	_	_	11	punct	_	Translit=,|Word=,
+11	gai7	gai7	AUX	_	_	7	parataxis	_	Translit=gai7|Word=gai7
+12	汝	汝	PRON	_	_	14	subj	_	Translit=le2|Word=汝
+13	唔	唔	ADV	_	_	14	mod	_	Translit=m6|Word=唔
+14	dui3	dui3	ADJ	_	_	11	comp:pred	_	Translit=dui3|Word=dui3
+15	。	。	PUNCT	_	_	1	punct	_	Translit=.|Word=。
+

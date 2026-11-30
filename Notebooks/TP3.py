@@ -1,6 +1,6 @@
 import marimo
 
-__generated_with = "0.25.0"
+__generated_with = "0.26.0"
 app = marimo.App(width="medium")
 
 
@@ -41,7 +41,7 @@ def _(dev, encodeur, test, train, tv, u):
 
 @app.cell
 def _(X_train, X_valid, Y_train, Y_valid, keras, labels, tv, u):
-    model = u.create_model_func(30, tv.get_vocabulary(), nb_classes=len(labels), optim='adam')
+    model = u.create_model_seq(30, tv.get_vocabulary(), nb_classes=len(labels), optim='adam')
     history = model.fit(X_train, Y_train, 
                         epochs = 400,
                         validation_data=(X_valid, Y_valid),
@@ -54,25 +54,21 @@ def _(X_train, X_valid, Y_train, Y_valid, keras, labels, tv, u):
 def _(history, plt, u):
     u.plot_history(history)
     plt.show()
-    return
 
 
 @app.cell
 def _(X_test, Y_test, model):
     model.evaluate(X_test, Y_test, batch_size=1)
-    return
 
 
 @app.cell
 def matrice_de_confusion(X_test, Y_test, labels, model, u):
     u.plot_confusion(model, X_test, Y_test, labels)
-    return
 
 
 @app.cell
 def _(model):
     model.summary()
-    return
 
 
 @app.cell
@@ -81,14 +77,12 @@ def _(model, tv, u):
     from umap import UMAP
 
     u.plot_embeddings(model, tv, 0)
-    return
 
 
 @app.cell
 def _(keras, mo, model):
     keras.utils.plot_model(model, show_dtype=True, show_shapes=True, show_layer_names=True, show_layer_activations=True)
     mo.image("./model.png")
-    return
 
 
 if __name__ == "__main__":
