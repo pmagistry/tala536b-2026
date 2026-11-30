@@ -4,15 +4,15 @@ __generated_with = "0.25.1"
 app = marimo.App(width="medium")
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _(mo):
     mo.md(r"""
-    # TP3 bis : étiquetage morphosyntaxique (UPOS + XPOS) avec un BiLSTM
+    # étiquetage morphosyntaxique (UPOS + XPOS) avec un BiLSTM
 
-    Mode **transducteur** : pour chaque mot en entrée, le réseau produit une étiquette en sortie
+    Mode **transducteur** : chaque mot en entrée - étiquette en sortie
     (alors que la classification du TP3 produit une seule étiquette pour toute la séquence).
 
-    Corpus : UD_French-ParTUT (il a des XPOS ; Sequoia, GSD et FTB n'en ont pas).
+    Corpus : UD_French-ParTUT
     """)
     return
 
