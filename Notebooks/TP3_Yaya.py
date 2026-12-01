@@ -15,6 +15,19 @@ def _():
 
 
 @app.cell
+def _(history, plt, u):
+    u.plot_history(history)
+    plt.show()
+    return
+
+
+@app.cell
+def _(X_test, Y_test, model):
+    model.evaluate(X_test, Y_test, batch_size=1)
+    return
+
+
+@app.cell
 def _(u):
     corpus, labels, encodeur = u.load_data()
 
@@ -108,12 +121,10 @@ def _(X_test, Y_test, labels, model, u):
     return
 
 
-app._unparsable_cell(
-    r"""
-    u.plot_embeddings(model, tv, layer_idx=1)model.summary()
-    """,
-    name="_"
-)
+@app.cell
+def _(model, tv, u):
+    u.plot_embeddings(model, tv, layer_idx=1)
+    return
 
 
 @app.cell
